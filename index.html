@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="RuangSimpul — evaluasi kawasan transit dan arahan pengembangan ekonomi lokal di Jakarta Pusat." name="description"/>
+<title>RuangSimpul | 3D TOD District &amp; Local Economy Observatory</title>
+<style>
+:root{--black:#121212;--dark:#1c1c1c;--gray:#777;--muted:#aaa;--line:#d9d9d9;--paper:#f4f4f3;--white:#fff;--yellow:#f9cf32;--ink:#191919}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.55}button,select,input{font:inherit}button,select{cursor:pointer}button,a,select,input{outline-offset:4px}a{color:inherit}button{border:0}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.14;letter-spacing:-.035em}h2{font-size:clamp(25px,3vw,40px)}h3{font-size:20px}small,.muted{color:#666}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #be8d00}.wrap{width:min(1280px,92%);margin:auto}.top{position:sticky;top:0;z-index:1100;background:var(--black);color:white;border-bottom:1px solid #3b3b3b}.nav{display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:14px}.brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:800;letter-spacing:-1px;text-decoration:none}.brandmark{width:38px;height:38px;border-radius:9px;background:var(--yellow);display:grid;place-items:center;color:#111}.navlinks{display:flex;align-items:center;gap:22px}.navlinks a{text-decoration:none;font-size:13px;color:#ddd}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:7px;font-weight:700;background:var(--yellow);color:#151515;text-decoration:none}.btn:hover{background:#ffe171}.btn.ghost{background:transparent;border:1px solid #aaa;color:inherit}.btn.small{font-size:12px;padding:8px 11px}.eyebrow{font-size:11px;letter-spacing:.15em;font-weight:800;text-transform:uppercase;color:#786000}.hero{background:var(--black);color:white;padding:clamp(55px,9vw,120px) 0 68px;position:relative;overflow:hidden}.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:42px}.hero .eyebrow{color:var(--yellow)}.hero h1{font-size:clamp(45px,6.8vw,90px);max-width:850px;margin:16px 0 22px;font-weight:800;letter-spacing:-.075em}.hero h1 span{color:var(--yellow)}.hero p{font-size:clamp(15px,1.5vw,19px);color:#ccc;max-width:670px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-visual{border:1px solid #424242;background:#1b1b1b;border-radius:18px;padding:18px;box-shadow:0 18px 80px #0005}.hero-visual svg{width:100%;display:block}.hero-visual footer{display:flex;justify-content:space-between;color:#aaa;font-size:11px;padding:10px 0 0}.strip{background:var(--yellow);padding:17px 0}.strip .wrap{display:flex;gap:22px;justify-content:space-between;flex-wrap:wrap;font-size:12px;font-weight:800;letter-spacing:.05em}.section{padding:62px 0}.section-head{max-width:800px;margin-bottom:25px}.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}.card .num{font-size:11px;font-weight:800;background:#f3e5a1;display:inline-block;padding:4px 8px;border-radius:5px;margin-bottom:16px}.profile{display:flex;align-items:center;gap:16px;margin-top:20px;background:white;border:1px solid var(--line);border-radius:12px;padding:22px}.avatar{background:var(--black);color:var(--yellow);width:64px;height:64px;border-radius:12px;display:grid;place-items:center;font-size:24px;font-weight:800;flex:none}.profile p{margin:0}.dashboard{scroll-margin-top:80px;padding:34px 0 64px;background:#eaeae8}.dash-heading{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}.dash-heading h2{margin:6px 0}.dash-heading p{margin:0;color:#575757}.controls{display:flex;align-items:end;gap:12px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);padding:14px;border-radius:10px;margin-bottom:14px}.controls label{display:flex;flex-direction:column;gap:4px;font-size:11px;color:#555;font-weight:700;min-width:150px;flex:1}.controls select,.controls input,.lq input{background:#fff;border:1px solid #bbb;border-radius:6px;padding:9px 10px;color:#171717;min-width:0;width:100%}.status{border-left:4px solid var(--yellow);padding:10px 13px;background:#fff;margin-bottom:14px;font-size:12px;color:#4e4e4e}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}.kpi{background:var(--dark);color:white;border-radius:10px;padding:15px 17px;min-width:0}.kpi label{display:block;color:#c3c3c3;font-size:11px;font-weight:600}.kpi strong{display:block;font-size:clamp(20px,3vw,35px);color:var(--yellow);letter-spacing:-.045em;overflow-wrap:anywhere}.kpi small{color:#bcbcbc;font-size:10px}.workspace{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(300px,1fr);gap:14px;align-items:start}.mapcard{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;position:relative}.maphead{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:14px 16px;border-bottom:1px solid #ddd}.maphead strong{font-size:15px}.maphead small{font-size:11px}.mapframe{height:610px;position:relative;background:#d7d7d7}#map{height:100%;width:100%;background:#d7d7d7}.mapfoot{padding:10px 14px;font-size:11px;color:#555}.sidebar{display:grid;gap:12px}.sidebar .card{padding:16px}.sidebar h3{font-size:18px;margin-bottom:8px}.labelmini{font-size:11px;color:#666}.metricrow{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #ededed;padding:8px 0}.metricrow strong{font-variant-numeric:tabular-nums}.barrow{margin:11px 0}.bartext{display:flex;justify-content:space-between;gap:6px;font-size:12px}.bartrack{height:12px;border-radius:3px;background:#e9e9e9;overflow:hidden;margin-top:4px}.barfill{background:#d5a900;height:100%;border-radius:3px}.empty{background:#f3f3f3;color:#666;padding:12px;border-radius:6px;font-size:12px}.bottomgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.tablewrap{overflow:auto;max-height:340px}table.rs{width:100%;border-collapse:collapse;font-size:12px}table.rs th,table.rs td{padding:9px 7px;border-bottom:1px solid #e3e3e3;text-align:left;white-space:nowrap}table.rs th{position:sticky;top:0;background:#f3f3f3;color:#444}.lqgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.lqgrid label{font-size:11px;color:#555}.lqoutput{margin-top:12px;background:#f2f2f2;padding:12px;border-radius:7px}.lqoutput strong{font-size:21px}.refs{font-size:13px;overflow-wrap:anywhere}.refs a{color:#5c4a00}.footer{padding:26px 0;background:#151515;color:#c5c5c5;font-size:12px}.footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.leaflet-container{font-family:Arial,sans-serif!important}.leaflet-control-layers{max-height:370px;overflow:auto;color:#222;font-size:12px;max-width:200px}.leaflet-control-layers-expanded{padding:8px!important}.leaflet-control-layers label{display:flex;gap:5px;align-items:center;line-height:1.4;margin:5px 0}.leaflet-control-layers-selector{accent-color:#d5a900}.swatch{width:11px;height:11px;display:inline-block;border:1px solid #555;margin-right:4px;vertical-align:middle}.swatch.point{border-radius:50%}.swatch.line{height:3px}.leaflet-popup-content{max-width:245px}.leaflet-popup-content h3{font-size:16px;margin:0 0 7px}.leaflet-popup-content table{width:100%;border-collapse:collapse}.leaflet-popup-content th,.leaflet-popup-content td{padding:5px 3px;border-bottom:1px solid #eee;font-size:11px;text-align:left;overflow-wrap:anywhere}.leaflet-popup-content th{color:#555;font-weight:500}.leaflet-control-attribution{max-width:95%;white-space:normal}.map-error{position:absolute;inset:0;display:grid;place-items:center;padding:32px;text-align:center;background:#e2e2e2;z-index:1000}.map-error[hidden]{display:none}.rs-map-title{background:#151515;color:#fff;padding:8px 10px;border-radius:5px;box-shadow:0 1px 5px #0004;font-weight:700;font-size:12px;max-width:180px}.rs-map-title small{display:block;color:#f9cf32;font-size:10px}.station-label{font-weight:bold;font-size:11px}.pill{border-radius:4px;background:#f5e8a5;color:#4d3d00;font-size:10px;font-weight:bold;padding:3px 7px}.checkrow{display:flex;gap:8px;align-items:flex-start;margin:10px 0;font-size:12px}.checkrow input{margin-top:4px}.source-list li{margin:8px 0}.js-warning{padding:20px;background:#f9cf32;color:#111}
+@media(max-width:1000px){.workspace{grid-template-columns:1fr}.mapframe{height:550px}.sidebar{grid-template-columns:1fr 1fr}.hero .wrap{gap:20px}.hero h1{font-size:56px}}@media(max-width:650px){.navlinks a:not(.btn){display:none}.brand{font-size:19px}.nav{min-height:62px}.hero .wrap,.cards3,.bottomgrid,.sidebar{grid-template-columns:1fr}.hero{padding:48px 0}.hero h1{font-size:49px}.hero-visual{max-width:450px}.section{padding:36px 0}.kpis{grid-template-columns:repeat(2,1fr)}.mapframe{height:480px}.controls label{min-width:120px}.leaflet-control-layers{max-height:260px;max-width:155px}.strip .wrap{gap:8px}.dash-heading h2{font-size:29px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* RuangSimpul v2: document scrolling, permanent navigation, bright landing. */
+html,body{height:auto!important;min-height:100%;overflow-x:clip!important;overflow-y:visible!important;position:static!important;width:100%;touch-action:auto}html{scroll-padding-top:0}body{display:block!important}main{display:block;overflow:visible!important;height:auto!important}section[id]{scroll-margin-top:85px}.top{position:sticky!important;top:0;z-index:2500;background:#f9cf32;color:#151515;border-bottom:1px solid #c5a219;box-shadow:0 3px 12px #00000012}.navlinks a{color:#151515;font-weight:700}.navlinks a.btn{background:#171717;color:#fff}.brandmark{background:#fff3ba}.brand span:last-child{color:#151515!important}.hero{background:#f9cf32;color:#151515;padding:clamp(50px,7vw,100px) 0 68px}.hero .eyebrow{color:#544300}.hero h1 span{color:#151515;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:9px;text-decoration-color:#fff3b4}.hero p{color:#353127}.hero .btn{background:#151515;color:#fff}.hero .btn.ghost{color:#151515;border:1px solid #151515;background:transparent}.hero-visual{background:#252525;box-shadow:0 16px 40px #5c4a0033}.strip{background:#171717;color:#fff}.maphead .btn.ghost,.controls .btn.ghost{color:#151515}.mapframe{height:clamp(500px,68vh,720px)}#map{position:relative!important;inset:auto!important;height:100%!important;width:100%!important;overflow:hidden!important}.leaflet-control-layers{max-height:340px;max-width:205px}.leaflet-control-layers-expanded{background:#fff!important}.leaflet-popup-content{max-width:310px!important;min-width:170px;line-height:1.45}.leaflet-popup-content th{width:48%}.popupnote{padding:8px;background:#f8f2d2;border-radius:5px;margin:8px 0 0;font-size:11px;color:#3d350f}.maptools{display:flex;align-items:end;gap:10px;flex-wrap:wrap;padding:12px;background:#f8f8f8;border-bottom:1px solid #ddd}.maptools label{display:flex;flex-direction:column;gap:3px;font-size:11px;font-weight:700;flex:1;min-width:150px}.maptools select,.maptools input{padding:8px;border:1px solid #bbb;border-radius:5px;background:#fff;color:#171717;width:100%}.maptools .btn{align-self:end}.tileinfo{padding:8px 13px;background:#fff7d7;font-size:11px;color:#544300;border-top:1px solid #e7d28b}.knowledge{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}.knowledge article{background:white;border:1px solid #ddd;border-radius:10px;padding:15px}.knowledge h3{font-size:15px;margin:0 0 6px}.knowledge p{font-size:12px;color:#555;margin:0}.knowledge details{font-size:12px;color:#555}.knowledge summary{cursor:pointer;font-weight:bold;color:#222}.kpi small{line-height:1.4;display:block}.detailpanel{max-height:230px;overflow:auto}.detailpanel table{width:100%;border-collapse:collapse}.detailpanel th,.detailpanel td{text-align:left;font-size:12px;vertical-align:top;padding:6px;border-bottom:1px solid #eee;overflow-wrap:anywhere}.detailpanel th{font-weight:500;color:#555}.datahint{font-size:11px;color:#555;margin:6px 0}.map-error{z-index:1200}.mapframe:focus-within{outline:1px solid #c8a226}.leaflet-measure-resultpopup{z-index:1000}.leaflet-control-layers-list{margin:0}.checkrow input{width:auto!important}.rs-map-title{max-width:170px}.navlinks{flex-wrap:wrap;gap:16px}.nav{min-height:68px}.navlinks a:focus-visible{outline-color:#171717}
+@media(max-width:650px){html{scroll-padding-top:0}section[id]{scroll-margin-top:120px}.nav{flex-wrap:wrap;gap:5px;padding:8px 0;min-height:0}.navlinks{width:100%;gap:9px;justify-content:space-between}.navlinks a:not(.btn){display:inline-block!important}.navlinks a{font-size:11px}.navlinks a.btn{padding:6px 8px}.hero h1{font-size:clamp(40px,10vw,58px)}.knowledge{grid-template-columns:1fr}.mapframe{height:490px}.maptools label{min-width:120px}.leaflet-control-layers{max-width:142px;max-height:245px}.rs-map-title{font-size:10px;max-width:95px}.rs-map-title small{font-size:9px}}
+
+/* v3 landing enrichment and dashboard order */
+[hidden]{display:none!important}.navlinks{gap:clamp(7px,1.1vw,18px)}.navlinks a{white-space:nowrap}.hero-byline{display:flex;flex-wrap:wrap;gap:9px 14px;align-items:center;margin-top:24px;font-size:12px;color:#343127}.hero-byline b{font-size:16px}.hero-byline a{font-weight:bold;text-underline-offset:3px}.landing-detail{margin-top:28px;padding:24px;border:1px solid var(--line);background:#fff;border-radius:12px}.textcols{display:grid;grid-template-columns:1fr 1fr;gap:14px 30px}.textcols p{margin:0 0 12px;line-height:1.65}.research-question{border-left:5px solid var(--yellow);padding:14px 18px;background:#f8f3da;margin-top:14px}.research-question small{font-weight:800;letter-spacing:.1em;color:#665000}.research-question p{margin:6px 0 0;font-size:18px;font-weight:600}.guide-section{background:#ebebe9}.identity-card{display:grid;grid-template-columns:minmax(170px,240px) 1fr;gap:30px;align-items:start}.photo-column{display:grid;gap:9px;text-align:center}.photo-frame{aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:#e7e7e5;position:relative;border:1px solid #ccc}.photo-frame img{width:100%;height:100%;object-fit:cover}.photo-placeholder{height:100%;display:grid;align-content:center;justify-items:center;gap:8px;background:#232323;color:#f9cf32}.photo-placeholder span{font-size:clamp(44px,9vw,84px);font-weight:800;line-height:1}.photo-placeholder small{color:#ddd}.photo-upload{cursor:pointer}.sr-only-rs{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.profile-name{font-size:32px;margin:0 0 10px}.identity-table{border-collapse:collapse;width:100%;font-size:14px}.identity-table th,.identity-table td{padding:10px 8px;text-align:left;border-bottom:1px solid #e7e7e7;vertical-align:top}.identity-table th{color:#666;width:34%;font-weight:500}.identity-table td{font-weight:600}.formula-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}.formula-rs{border-left:4px solid var(--yellow);background:#f4f4f3;border-radius:6px;padding:16px}.formula-rs h3{margin:7px 0}.formula-rs p{margin-bottom:0}.formula-rs small{font-size:10px;font-weight:bold}.workspace{display:block}.mapframe{height:clamp(480px,66vh,700px)}.analysis-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}.dashboard-glossary-head{margin:30px 0 12px}.dashboard-glossary-head h2{font-size:27px}.ai-card{margin-top:14px;scroll-margin-top:95px}.ai-head{display:flex;align-items:start;justify-content:space-between;gap:12px}.ai-head h3{font-size:25px;margin:6px 0}.ai-head p{margin-bottom:10px}.ai-suggestions{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.ai-chip{padding:7px 10px;border-radius:6px;border:1px solid #d1c184;background:#faf5dc;font-size:12px;color:#3b3210;font-weight:600}.ai-chip:hover{background:var(--yellow)}.ai-messages{max-height:350px;min-height:112px;overflow-y:auto;background:#f2f2f0;border:1px solid #ddd;border-radius:9px;padding:12px;display:flex;flex-direction:column;gap:9px}.chat{max-width:94%;padding:10px 12px;border-radius:8px;overflow-wrap:anywhere;white-space:pre-wrap;font-size:13px}.chat p{margin:4px 0 0}.chat b{font-size:11px;display:block}.chat.assistant{background:white;border:1px solid #ddd;align-self:flex-start}.chat.user{background:#f9cf32;color:#171717;align-self:flex-end}.ai-form{display:flex;gap:8px;align-items:stretch;margin-top:10px}.ai-form textarea{resize:vertical;min-width:0;flex:1;padding:10px;border:1px solid #aaa;border-radius:7px;font:inherit}.ai-form button:disabled{opacity:.55;cursor:wait}.ai-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px}.ai-settings{padding:12px 0 0;border-top:1px solid #ddd;margin-top:12px;font-size:12px}.ai-settings summary{font-weight:700;cursor:pointer}.ai-settings label:not(.checkrow){display:grid;gap:4px;max-width:580px;margin:8px 0}.ai-settings input:not([type=checkbox]),.ai-settings select{border:1px solid #aaa;border-radius:5px;padding:8px;width:100%;background:white}.ai-settings p{margin:9px 0}.ai-settings .checkrow{max-width:680px}.ai-settings a{color:#665000}.ref-list li,.limit-list li,.src-list li{margin:7px 0;overflow-wrap:anywhere}.nav .brand{flex-shrink:0}
+@media(max-width:900px){.nav{flex-wrap:wrap;padding:8px 0}.navlinks{width:100%;justify-content:space-between}.textcols{grid-template-columns:1fr}section[id],.ai-card{scroll-margin-top:125px}}@media(max-width:650px){.identity-card,.formula-grid,.analysis-panels{grid-template-columns:1fr}.photo-column{max-width:240px;margin:auto;width:100%}.navlinks{justify-content:flex-start;gap:8px 14px}.navlinks a{font-size:11px}.mapframe{height:480px}.ai-form{flex-wrap:wrap}.ai-form textarea{flex-basis:100%}.ai-form .btn{margin-left:auto}.ai-head{flex-wrap:wrap}.landing-detail{padding:16px}.identity-table th{width:38%}.hero-byline{font-size:11px}section[id],.ai-card{scroll-margin-top:150px}}
+</style>
+<style>
+/* v4: calmer editorial palette and independent pages */
+:root{--yellow:#ffcf32;--paper:#f7f7f5;--line:#e1e1dd;--black:#171717}body{background:#fafaf9} .top{background:#fff!important;border-bottom:1px solid #e4e4df!important;box-shadow:0 2px 12px #00000009;color:#171717}.brandmark{background:var(--yellow);color:#151515}.navlinks a{color:#383838;font-weight:600}.navlinks a.btn{background:#171717;color:#fff}.navlinks a:hover:not(.btn){color:#8a6500}.navlinks a[aria-current=page]{text-decoration:underline;text-decoration-color:#e2ae00;text-underline-offset:6px}.nav{min-height:70px}.btn{background:var(--yellow)}.btn:hover{background:#ffe37d}.hero{background:linear-gradient(115deg,#fff 0%,#faf9f5 58%,#efeee8 100%)!important;padding:clamp(50px,7vw,105px) 0 87px;color:#181818}.hero .eyebrow{color:#6a5500;display:inline-flex;padding:6px 11px;border-radius:4px;background:#fff0b1}.hero h1{font-size:clamp(44px,6.3vw,82px);line-height:1.03;letter-spacing:-.065em}.hero h1 span{text-decoration:none;color:#171717;box-shadow:inset 0 -.15em #ffdf68}.hero p{color:#474747}.hero .btn{background:#ffcf32;color:#151515}.hero .btn:hover{background:#ffe58c}.hero .btn.ghost{background:#fff;border-color:#c8c8c1;color:#171717}.hero-visual{background:#242424;box-shadow:0 20px 35px #0002;border:1px solid #333}.hero-byline{color:#555}.strip{background:transparent;color:white;padding:0;position:relative;z-index:2;margin-top:-37px}.strip .wrap{background:#191919;border-radius:13px;padding:20px 24px;box-shadow:0 12px 25px #0002;gap:12px}.strip .wrap span{flex:1;min-width:135px;padding:9px 12px;border-radius:7px;background:#ffcf32;color:#161616;text-align:center;font-size:11px}.section{padding:66px 0}.section-head{max-width:850px}.card{border-color:#e1e1dd;box-shadow:0 2px 8px #00000003}.guide-section{background:#f0f0ed}.research-question{background:#fff7d8}.landing-detail{border-color:#e2e2dd}.section:nth-of-type(odd){background:#fff}.cta-band{background:#1b1b1b;color:#fff;border-radius:14px;padding:30px 34px;display:flex;align-items:center;justify-content:space-between;gap:22px}.cta-band h2{font-size:clamp(24px,3vw,36px);margin:0 0 8px}.cta-band p{color:#ddd;margin:0}.cta-band .btn{flex:none}.cta-wrap{padding:30px 0 65px}.dashboard{background:#f3f3f1;padding-top:28px}.footer{background:#191919}.kpi{background:#262626}.kpi strong{color:#ffcf32}.dashboard .dash-heading h2{font-size:clamp(25px,3.5vw,40px)}.dashboard .workspace{display:block}.mapframe{height:clamp(500px,72vh,780px);isolation:isolate}.mapcard{box-shadow:0 5px 24px #00000009}.maphead{padding:16px 20px}.maphead .btn.ghost{border-color:#d4d4ce}.tileinfo{background:#faf8ee;border-color:#e6dfc8}.mapfoot{padding:12px 16px}.leaflet-control-scale{margin:0 0 16px 14px!important}.leaflet-control-scale-line{background:rgba(255,255,255,.97)!important;color:#111!important;border:2px solid #171717!important;border-top:0!important;font-size:12px!important;font-weight:700;text-shadow:none!important;line-height:1.2!important;padding:4px 6px!important;box-shadow:0 1px 3px #0003}.leaflet-bottom.leaflet-left{z-index:780!important}.rs-map-title{background:#fff;color:#151515;box-shadow:0 2px 7px #0002;border:1px solid #ddd}.rs-map-title small{color:#635000}.map-toolbar{position:absolute;top:12px;right:12px;z-index:910;display:flex;flex-direction:column;gap:4px;padding:5px;background:#fffffff2;border:1px solid #d7d7cd;border-radius:13px;box-shadow:0 3px 16px #0003}.map-tool{display:grid;place-items:center;width:38px;height:38px;border-radius:8px;background:transparent;color:#232323;padding:5px}.map-tool:hover,.map-tool[aria-pressed=true]{background:#ffdf69}.map-tool svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.map-float{position:absolute;z-index:900;top:12px;right:68px;width:min(350px,calc(100% - 86px));max-height:calc(100% - 24px);display:flex;flex-direction:column;background:#fffffff5;border:1px solid #d8d8d0;border-radius:14px;box-shadow:0 5px 22px #0003;overflow:hidden;color:#222;backdrop-filter:blur(10px)}.float-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border-bottom:1px solid #e1e1dc;background:#f8f8f5}.float-head h3{font-size:16px;margin:0;letter-spacing:-.015em}.float-close{width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid #ddd;font-size:19px;color:#333;line-height:1}.float-body{overflow:auto;padding:10px 13px;overscroll-behavior:contain;scrollbar-width:thin}.layer-group-title{font-size:10px;letter-spacing:.12em;color:#6c6b63;font-weight:800;text-transform:uppercase;padding:8px 0 4px;border-bottom:1px solid #eee}.layer-item{display:grid;grid-template-columns:20px 20px minmax(0,1fr);gap:8px;align-items:start;padding:9px 0;border-bottom:1px solid #ecece6}.layer-item input{width:17px;height:17px;margin:2px 0 0;accent-color:#c79b00}.layer-item .swatch{margin-top:5px;width:15px;height:15px;border:1px solid #4e4e4e}.layer-item .swatch.line{height:4px;margin-top:10px}.layer-item b{display:block;font-size:12px;line-height:1.3}.layer-item small{display:block;font-size:10px;line-height:1.3;margin-top:2px;color:#666}.float-body .maptools{background:transparent;padding:10px 0 0;border:0}.float-body .maptools label{min-width:100%;width:100%}.base-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.base-card{display:block;text-align:left;background:#fff;border:1px solid #deded7;border-radius:9px;overflow:hidden;padding:0;color:#222;position:relative}.base-card[aria-pressed=true]{border-color:#a77e00;box-shadow:0 0 0 2px #ffcf32}.base-card:focus-visible{outline:2px solid #ad8400}.base-art{height:75px;position:relative;display:block;background:#e7e6df;overflow:hidden}.base-art svg{width:100%;height:100%;display:block}.base-card .radio-dot{position:absolute;top:7px;left:7px;width:15px;height:15px;border:1px solid #777;background:#fff;border-radius:50%;z-index:1}.base-card[aria-pressed=true] .radio-dot{background:#e1b000;box-shadow:inset 0 0 0 3px white}.base-name{padding:8px;font-size:11px;font-weight:700;display:block;line-height:1.25}.base-note{font-size:10px;color:#666;line-height:1.4;margin:10px 0 2px}.map-measure-hint{font-size:11px;margin:0;padding:8px 0;color:#555}.map-toolbar .map-tool:disabled{opacity:.4;cursor:not-allowed}.map-error{z-index:1200}.source-callout{border-left:5px solid #ffcf32;padding:12px 16px;background:#fff;margin:20px 0;font-size:13px}.dash-back{white-space:nowrap}.maptools[hidden]{display:none!important}
+@media(max-width:650px){.hero{padding:40px 0 66px}.hero h1{font-size:clamp(40px,10vw,56px)}.strip .wrap{padding:12px;display:grid;grid-template-columns:1fr 1fr}.strip .wrap span{min-width:0;font-size:10px;padding:8px}.cta-band{flex-direction:column;align-items:start;padding:24px}.section{padding:40px 0}.mapframe{height:540px}.map-toolbar{right:8px;top:8px}.map-tool{width:34px;height:34px}.map-float{right:58px;top:8px;width:min(320px,calc(100% - 66px));max-height:calc(100% - 16px)}.base-art{height:60px}.navlinks{gap:9px 12px}.leaflet-control-scale{margin-bottom:18px!important}.maphead{padding:12px}.float-head{padding:10px}.float-body{padding:9px}.layer-item{padding:8px 0}}
+</style><link href="css/leaflet.css" rel="stylesheet"/><link href="css/fontawesome-all.min.css" rel="stylesheet"/><link href="css/leaflet-measure.css" rel="stylesheet"/><style>/* v5: one HTML, two views; independent metric scale */
+[hidden]{display:none!important}.rs-scale{position:absolute;bottom:25px;left:12px;z-index:800;background:#fffffff5;color:#171717;padding:6px 9px 8px;border:1px solid #aaa;border-radius:5px;box-shadow:0 2px 6px #0002;pointer-events:none;font:700 12px Arial,sans-serif;text-align:center;min-width:55px}.rs-scale-line{height:9px;border:2px solid #171717;border-top:0;margin:4px auto 0;background:linear-gradient(90deg,#222 50%,#fff 50%);box-sizing:border-box}.rs-scale[hidden]{display:none!important}.zero-note{font-size:12px;color:#565656;line-height:1.5;margin:0 0 14px;background:#fff8db;border:1px solid #e4d38e;border-radius:7px;padding:10px 13px}.imputed{font-size:.72em;color:#f9cf32;vertical-align:super}.kpi .imputed{color:#ffdf63}.profile img{object-fit:cover} .view-back{margin-bottom:14px}.navlinks a[aria-current=page]{text-decoration:underline;text-decoration-color:#d9a600;text-underline-offset:5px}</style><style>.rs-rec{font-size:12px;color:#242424;display:grid;gap:9px}.rs-rec-context{font-size:12px;font-weight:700;margin:0;color:#555}.rs-rec-item{border:1px solid #ddd;border-radius:8px;padding:10px 11px;background:#fff}.rs-rec-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-size:13px}.rs-rec-top strong:last-child{font-size:15px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.rs-rec-level{font-size:11px;font-weight:750;display:inline-block;margin:5px 0 2px;border-radius:4px;padding:2px 6px;background:#eee;color:#444}.rs-rec-high{background:#fff0a5;color:#4a3a00}.rs-rec-low{background:#e6e6e6;color:#333}.rs-rec-equal{background:#f4f4f4;color:#333}.rs-rec-meta{font-size:10px;color:#666;margin:2px 0 5px}.rs-rec-item p,.rs-rec-action p,.rs-rec-priority p{margin:5px 0 0;line-height:1.5}.rs-rec-action{border-left:3px solid #aaa;padding:10px 12px;background:#f4f4f3;border-radius:4px}.rs-rec-action strong{display:block;font-size:12px}.rs-rec-action p+strong{margin-top:10px}.rs-rec-priority{background:#fff3be;border-left:4px solid #e0b41c;border-radius:5px;padding:11px 12px}.rs-rec-method{font-size:11px;color:#555}.rs-rec-method summary{cursor:pointer;font-weight:700}.rs-rec-method p{margin:5px 0}.rs-rec-method a{color:#584700;text-decoration:underline}</style>
+
+<style>
+/* RuangSimpul v7 — interactive Three.js 3D network hero */
+.rs-3d-visual{height:clamp(350px,39vw,470px);min-height:350px;padding:0!important;position:relative;isolation:isolate;overflow:hidden;border:1px solid #343434!important;border-radius:18px;background:radial-gradient(ellipse at 48% 46%,#333027 0%,#20201e 43%,#111 100%)!important;box-shadow:0 22px 55px #0002!important}
+.rs-3d-visual:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 50% 52%,transparent 25%,#08080855 100%),linear-gradient(180deg,#1113 0%,transparent 22%,transparent 76%,#09090966 100%)}
+#nodeNetwork3d{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;outline:0}
+.rs-3d-fallback{position:absolute;inset:0;display:grid;place-items:center;opacity:0;visibility:hidden;z-index:0;transition:opacity .25s ease}
+.rs-3d-fallback svg{width:100%;height:100%;display:block;opacity:.9}
+.rs-3d-visual.is-fallback #nodeNetwork3d{display:none}
+.rs-3d-visual.is-fallback .rs-3d-fallback{opacity:1;visibility:visible}
+.rs-3d-topline,.rs-3d-bottomnote{position:absolute;z-index:3;left:17px;right:17px;display:flex;align-items:center;justify-content:space-between;gap:8px;color:#c9c5b9;font-size:9px;letter-spacing:.13em;font-weight:800;pointer-events:none}
+.rs-3d-topline{top:16px}.rs-3d-bottomnote{bottom:46px;color:#8e8b82;font-size:8px;letter-spacing:.12em}
+.rs-3d-status{display:inline-flex;align-items:center;gap:6px;color:#f5d86c}.rs-3d-status i{width:6px;height:6px;border-radius:50%;background:#ffcf32;box-shadow:0 0 11px #ffcf32;display:inline-block}
+.rs-3d-label{position:absolute;z-index:3;padding:5px 8px;border:1px solid #82703b88;border-radius:4px;background:#151515a8;color:#f6d76b;font-size:9px;font-weight:800;letter-spacing:.1em;backdrop-filter:blur(5px);pointer-events:none}
+.rs-3d-label-node{left:10%;top:27%}.rs-3d-label-place{right:9%;top:45%}.rs-3d-label-economy{left:22%;bottom:19%}
+.rs-3d-visual footer{position:absolute;z-index:3;left:17px;right:17px;bottom:10px;padding:0;color:#aaa;font-size:10px;pointer-events:none}
+.hero .wrap{grid-template-columns:1.08fr .92fr;gap:clamp(22px,4vw,52px)}
+@media(max-width:1000px){.rs-3d-visual{height:390px}.hero .wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.hero .wrap{grid-template-columns:1fr}.rs-3d-visual{height:330px;min-height:330px;margin-top:5px}.rs-3d-topline,.rs-3d-bottomnote{left:12px;right:12px}.rs-3d-topline{top:12px;font-size:8px}.rs-3d-bottomnote{bottom:43px;font-size:7px}.rs-3d-label{font-size:8px;padding:4px 6px}.rs-3d-visual footer{left:12px;right:12px;font-size:9px}}
+@media(prefers-reduced-motion:reduce){.rs-3d-fallback{transition:none}}
+</style>
+
+</head>
+<body class="landing-page">
+<header class="top"><nav class="wrap nav"><a class="brand" href="#beranda"><span class="brandmark"><svg aria-hidden="true" height="28" viewbox="0 0 28 28" width="28"><path d="M5 5L14 14 23 5M14 14l9 9M14 14l-9 9" fill="none" stroke="currentColor" stroke-width="2.4"></path><g fill="#121212"><circle cx="5" cy="5" r="3"></circle><circle cx="23" cy="5" r="3"></circle><circle cx="23" cy="23" r="3"></circle><circle cx="5" cy="23" r="3"></circle><circle cx="14" cy="14" r="4"></circle></g></svg></span>RuangSimpul<span style="color:var(--yellow)">.</span></a><div class="navlinks"><a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#isi-dashboard">Panduan</a><a href="#pengetahuan">Indikator</a><a href="#metode">Metodologi</a><a href="#sumber">Sumber</a><a href="#identitas">Identitas</a><a href="#asisten">Asisten AI</a><a class="btn small" href="#dashboard">Buka WebGIS ↗</a></div></nav></header>
+<main><div id="landingView"><section class="hero" id="beranda"><div class="wrap"><div><div class="eyebrow">Transit &amp; Local Economy Observatory / Jakarta Pusat</div><h1>Memahami transit.<br/><span>Menghubungkan ruang.</span></h1><p>Evaluasi karakteristik kawasan transit dan arahan pengembangan ekonomi lokal berbasis Node–Place Model di Jakarta Pusat.</p><p style="font-size:14px">Jelajahi simpul kereta, struktur kawasan, dan persebaran UMKM terdata pada pita jarak hingga 800 meter. Temukan indikasi kebutuhan pengembangan berdasarkan data spasial, bukan asumsi.</p><div class="actions"><a class="btn" href="#dashboard">Jelajahi WebGIS ↗</a><a class="btn ghost" href="#metode">Baca metodologi</a></div><div class="hero-byline"><b>Noka Kusuma Maharani</b><span>NPM 2406350860 · Geografi UI</span><a href="#identitas">Profil penyusun ↗</a></div></div><div aria-label="Animasi miniatur tiga dimensi kawasan TOD yang menampilkan stasiun, rel, jalan, bangunan campuran, ruang publik, dan koneksi pejalan kaki; bukan peta aktual" class="hero-visual rs-3d-visual" id="nodeNetworkStage" role="img">
+<canvas aria-hidden="true" id="nodeNetwork3d"></canvas>
+<div aria-hidden="true" class="rs-3d-fallback"><svg viewBox="0 0 460 340" role="presentation"><defs><linearGradient id="todFloor" x2="0" y2="1"><stop stop-color="#34342f"/><stop offset="1" stop-color="#171816"/></linearGradient><linearGradient id="todGold" x2="0" y2="1"><stop stop-color="#ffe27b"/><stop offset="1" stop-color="#b88913"/></linearGradient></defs><rect width="460" height="340" fill="#191a18"/><path d="M26 235 226 125 435 237 231 326Z" fill="url(#todFloor)" stroke="#70633d" stroke-width="1.5"/><path d="M34 216 226 110 428 220M66 257 258 151 392 225" stroke="#a58b45" stroke-opacity=".45" stroke-width="2" fill="none"/><path d="M42 265 246 153 427 252" stroke="#c5a64e" stroke-width="9" stroke-opacity=".18" fill="none"/><path d="M58 170 262 283M87 151 290 263" stroke="#bfc0b9" stroke-width="2" stroke-opacity=".75"/><path d="M51 162 256 275M96 143 300 256" stroke="#ffcf32" stroke-width="3" stroke-opacity=".9"/><g stroke="#111" stroke-width="2"><path d="M58 138 91 119 130 140 96 160Z" fill="#646d6c"/><path d="M58 138V184L96 206V160Z" fill="#333b3b"/><path d="M96 160V206L130 186V140Z" fill="#242c2c"/><path d="M154 103 189 83 229 105 193 126Z" fill="#7a817e"/><path d="M154 103V159L193 182V126Z" fill="#3b4443"/><path d="M193 126V182L229 160V105Z" fill="#252d2d"/><path d="M315 136 348 117 389 139 355 159Z" fill="#777d78"/><path d="M315 136V191L355 214V159Z" fill="#3c4542"/><path d="M355 159V214L389 192V139Z" fill="#242d2a"/></g><g fill="#ffdb68" opacity=".85"><path d="M69 145 78 140 78 150 69 155ZM84 154 93 149 93 159 84 164ZM166 111 176 105 176 116 166 122ZM183 121 193 115 193 126 183 132ZM327 144 337 138 337 149 327 155ZM344 154 354 148 354 159 344 165Z"/></g><g stroke="#111" stroke-width="2"><path d="M184 188 232 161 288 192 239 220Z" fill="#d4c7a0"/><path d="M184 188V224L239 257V220Z" fill="#56615d"/><path d="M239 220V257L288 226V192Z" fill="#303a37"/><path d="M180 183 231 154 294 189 242 225Z" fill="#e4c65c"/><path d="M194 186 231 165 279 192 242 214Z" fill="#2b3636"/><path d="M196 188 231 168 274 192" stroke="#d7e1dd" stroke-width="3" fill="none"/><path d="M207 205V224M225 195V235M261 194V238" stroke="#e7d6a2" stroke-width="3"/></g><path d="M26 234 226 125 435 237" stroke="#f9cf32" stroke-width="2" fill="none" stroke-opacity=".6"/><g fill="#f9cf32" stroke="#191919" stroke-width="2"><circle cx="241" cy="241" r="5"/><circle cx="127" cy="226" r="4"/><circle cx="330" cy="272" r="4"/></g><g fill="#d4c58e" font-family="Arial,sans-serif" font-size="10" font-weight="700"><text x="204" y="147">STASIUN / TRANSIT HUB</text><text x="48" y="115">MIXED USE</text><text x="317" y="112">LOCAL ECONOMY</text></g><path d="M240 245 129 226M240 245 330 272" stroke="#ffcf32" stroke-width="2" stroke-dasharray="4 5" fill="none"/></svg></div>
+<div class="rs-3d-topline"><span>RUANGSIMPUL / TOD DISTRICT MODEL</span><span class="rs-3d-status"><i></i> URBAN SYSTEM ACTIVE</span></div>
+<div class="rs-3d-label rs-3d-label-node">01 / STATION &amp; RAIL</div><div class="rs-3d-label rs-3d-label-place">02 / MIXED-USE AREA</div><div class="rs-3d-label rs-3d-label-economy">03 / LOCAL ECONOMY</div>
+<div class="rs-3d-bottomnote"><span>TRANSIT • WALKABILITY • LAND USE • ECONOMY</span><span>CONCEPTUAL VISUALIZATION</span></div>
+<footer><span>RuangSimpul / TOD conceptual model</span><span>Isometric 3D urban diorama</span></footer>
+</div></div></section>
+<div class="strip"><div class="wrap"><span>01 / NODE–PLACE</span><span>02 / DISTRIBUSI UMKM</span><span>03 / WEBGIS INTERAKTIF</span><span>04 / OPEN DATA</span></div></div>
+<section class="section" id="tentang"><div class="wrap"><div class="section-head"><div class="eyebrow">Tentang penelitian</div><h2>Transportasi bukan hanya tentang stasiun.</h2><p>Hubungan antara karakteristik simpul transportasi, fungsi kawasan, dan distribusi kegiatan ekonomi perlu dipahami sebelum menyusun arahan pengembangan. RuangSimpul menyajikan bukti spasial untuk mengevaluasi karakteristik tersebut secara bersama, tanpa menyimpulkan dampak ekonomi kausal dari data potong lintang.</p></div><div class="cards3"><article class="card"><span class="num">01 / NODE</span><h3>Simpul transportasi</h3><p>Lokasi stasiun, moda, jaringan kereta, dan indikator aksesibilitas dari hasil olah data.</p></article><article class="card"><span class="num">02 / PLACE</span><h3>Karakteristik kawasan</h3><p>Kepadatan bangunan, jaringan jalan, persimpangan, dan keragaman penggunaan lahan.</p></article><article class="card"><span class="num">03 / ECONOMY</span><h3>Ekonomi lokal</h3><p>Jumlah serta kepadatan UMKM terdata menurut zona jarak. Bukan pengukuran omzet atau kesejahteraan.</p></article></div><div class="landing-detail"><div class="eyebrow">Latar kasus / landasan ilmiah</div><h3>Mengapa kawasan transit perlu dievaluasi?</h3><div class="textcols"><p>Kualitas kawasan berorientasi transit (TOD) tidak cukup dinilai dari keberadaan stasiun. Bertolini (1999) memperkenalkan Node–Place Model untuk memahami hubungan antara fungsi simpul transportasi dan karakteristik tempat di sekitarnya. Di Jakarta, Widita dkk. (2025) mengaitkan karakteristik TOD dengan jumlah penumpang KRL, sehingga lingkungan sekitar stasiun relevan bagi perencanaan transportasi.</p><p>Variasi itu terlihat jelas di Dukuh Atas. Fatmawati dkk. (2025) menemukan perbedaan konektivitas pejalan kaki dan entropi guna lahan pada lima simpul transit. BNI City tergolong <i>unbalanced place</i>, sedangkan KRL Sudirman dan MRT Dukuh Atas tergolong <i>unbalanced node</i>. Temuan ini menjadi bukti lokal bahwa hubungan simpul dan fungsi kawasan bervariasi, bukan bukti bahwa UMKM tersisih.</p><p>RuangSimpul menambahkan satu lapisan: sebaran UMKM terdata di sekitar stasiun. Kopczewska dkk. (2024) menunjukkan bahwa kepadatan penduduk dan aglomerasi usaha perlu dibaca bersama. Karena itu, kepadatan UMKM di sini hanya menjadi konteks ekonomi lokal. Angka ini bukan ukuran omzet, kemiskinan, atau dampak kausal pembangunan stasiun.</p></div><div class="research-question"><small>PERTANYAAN PENELITIAN</small><p>Bagaimana karakteristik Node–Place dan distribusi UMKM terdata berbeda di antara kawasan stasiun, dan arahan pengembangan apa yang layak ditinjau dari perbedaan itu?</p></div></div></div></section><section class="section guide-section" id="isi-dashboard"><div class="wrap"><div class="section-head"><div class="eyebrow">Panduan eksplorasi</div><h2>Apa yang dapat dibaca dari dashboard?</h2><p>Mulai dari simpul transportasi, kemudian bandingkan indikator kawasan dan distribusi ekonomi lokal. Setiap hasil mengikuti atribut data yang tersedia.</p></div><div class="cards3"><article class="card"><span class="num">01 / PETA</span><h3>Stasiun, rel &amp; kelurahan</h3><p>Stasiun menjadi titik acuan analisis; rel memperlihatkan jaringan transit, dan kelurahan memberi konteks administrasi. Buka legenda untuk membaca simbol, lalu klik objek untuk melihat atributnya.</p></article><article class="card"><span class="num">02 / DELINEASI</span><h3>Lima pita jarak</h3><p>0–100, 100–200, 200–400, 400–600, dan 600–800 m dari stasiun. Ini jarak lurus, bukan waktu tempuh berjalan kaki.</p></article><article class="card"><span class="num">03 / STATISTIK</span><h3>Profil &amp; perbandingan</h3><p>Lihat skor Node dan Place, jumlah UMKM terdata, luas zona, kepadatan serta grafik per ring. Atribut numerik NULL diisi 0 untuk tampilan (imputasi). Tanda — berarti nilai tidak dapat dihitung atau tidak ditemukan.</p></article><article class="card"><span class="num">04 / KONEKTIVITAS</span><h3>Indikator fisik kawasan</h3><p>Kepadatan jalan, persimpangan, bangunan, dan entropi guna lahan memberi konteks tentang struktur kawasan. Tidak menggantikan pengukuran kualitas jalur pedestrian.</p></article><article class="card"><span class="num">05 / ANALISIS</span><h3>Arahan kajian lanjutan</h3><p>Interpretasi data terpilih membantu mengidentifikasi hal yang perlu ditinjau lebih lanjut. LQ hanya dihitung jika kategori dan total populasi usaha telah diverifikasi.</p></article><article class="card"><span class="num">06 / PANDUAN</span><h3>Asisten RuangSimpul</h3><p>Ajukan pertanyaan tentang istilah peta, indikator, atau cara membaca hasil. Mode kamus lokal tersedia tanpa API. Layanan Gemini bersifat opsional dengan API Key pribadi.</p></article></div><div class="actions"><a class="btn" href="#dashboard">Mulai eksplorasi peta ↗</a></div></div></section><section class="section" id="identitas"><div class="wrap"><div class="section-head"><div class="eyebrow">Tentang penyusun</div><h2>Identitas Mahasiswa.</h2><p>Tugas Pengganti UAS WebGIS · Desember 2026</p></div><div class="card identity-card"><div class="photo-column"><div class="photo-frame"><img alt="Foto Noka Kusuma Maharani" id="profilePhoto" src="assets/profile.jpg"/><div class="photo-placeholder" hidden="" id="photoPlaceholder"><span>O</span><small>Noka Kusuma Maharani</small></div></div></div><div><span class="num">PENYUSUN / 2026</span><h3 class="profile-name">Noka Kusuma Maharani</h3><table class="identity-table"><tbody><tr><th>Nama</th><td>Noka Kusuma Maharani</td></tr><tr><th>NPM</th><td>2406350860</td></tr><tr><th>Program studi</th><td>Geografi</td></tr><tr><th>Departemen</th><td>Geografi</td></tr><tr><th>Fakultas / universitas</th><td>FMIPA · Universitas Indonesia</td></tr><tr><th>Mata kuliah</th><td>Kartografi Interaktif dan Visualisasi Dijital (B)</td></tr><tr><th>Dosen pengampu</th><td>Satria Indratmoko, M.Sc dan Iqbal Putut Ash Shidiq, S.Si., M.Sc., Ph.D.</td></tr><tr><th>Proyek</th><td>RuangSimpul — Transit &amp; Local Economy Observatory</td></tr><tr><th>Jenis tugas</th><td>Tugas Pengganti UAS WebGIS</td></tr></tbody></table></div></div></div></section>
+<section class="section" id="metode"><div class="wrap"><div class="section-head"><div class="eyebrow">Metodologi / transparansi</div><h2>Data, metode, dan batasan.</h2><p>Alur: geoportal instansi → QGIS → qgis2web → Leaflet → analisis atribut JavaScript → GitHub Pages.</p></div><div class="cards3"><article class="card"><h3>Sumber data</h3><p>Data yang digunakan diperoleh dari layanan geoportal data sebagai berikut.</p><ul class="source-list"><li><a href="https://jakartasatu.jakarta.go.id/geoportal" rel="noopener" target="_blank">Jakarta Satu — geoportal utama</a></li><li><a href="https://tanahair.indonesia.go.id/portal-web/" rel="noopener" target="_blank">BIG — Ina Geoportal</a></li><li><a href="https://satudata.jakarta.go.id/" rel="noopener" target="_blank">Satu Data Jakarta</a></li><li><a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a></li></ul></article><article class="card"><h3>Analisis</h3><p>Node dan Place ditampilkan sesuai nilai sumber. Kepadatan UMKM dihitung per zona dari jumlah dibagi luas km².</p><p>Data mentah UMKM seperti nama pemilik beserta identitas perorangan tidak ditampilkan karena mengandung data pribadi. Agregat antarstasiun tidak dijumlahkan karena zona dapat tumpang tindih. Aglomerasi lama hanya sebagai pendukung.</p></article><article class="card refs"><h3>Referensi utama</h3><p>Bertolini, L. (1999). Spatial development patterns and public transport: The application of an analytical model in the Netherlands. <i>Planning Practice &amp; Research, 14</i>(2), 199–210. <a href="https://doi.org/10.1080/02697459915724" rel="noopener" target="_blank">DOI</a></p><p>Kopczewska et al. (2024). Population density as the attractor of business to the place. <i>Scientific Reports</i>. Persamaan (5). <a href="https://doi.org/10.1038/s41598-024-73341-8" rel="noopener" target="_blank">Artikel asli</a></p><p><a href="https://github.com/qgis2web/qgis2web" rel="noopener" target="_blank">qgis2web</a> · <a href="https://leafletjs.com/" rel="noopener" target="_blank">Leaflet</a></p></article></div><div class="landing-detail"><h3>Alur pengolahan yang dapat direplikasi</h3><div class="cards3"><article class="card"><span class="num">01 / TAHAP</span><h3>Akuisisi resmi</h3><p>Titik stasiun, garis rel, dan poligon kelurahan dari geoportal Jakarta Satu melalui QGIS.</p></article><article class="card"><span class="num">02 / TAHAP</span><h3>Standardisasi</h3><p>GeoPackage, perbaikan geometri, deduplikasi, dan reproyeksi ke EPSG:32748 untuk jarak dan luas.</p></article><article class="card"><span class="num">03 / TAHAP</span><h3>Delineasi</h3><p>Buffer bertingkat, selisih antarbuffer, dan pemotongan batas Jakarta Pusat bila sesuai dengan cakupan sumber. Periksa identitas ring dan luas efektif.</p></article><article class="card"><span class="num">04 / TAHAP</span><h3>Penghitungan</h3><p>Gunakan N_UMKM dan luas dari ekspor. Count Points in Polygon hanya bila perlu penghitungan ulang.</p></article><article class="card"><span class="num">05 / TAHAP</span><h3>Diagnosis</h3><p>Perbandingan antarstasiun dan antarring, dengan aturan interpretasi yang dapat ditelusuri.</p></article><article class="card"><span class="num">06 / TAHAP</span><h3>Publikasi</h3><p>Ekspor ke EPSG:4326 dan peta Leaflet melalui qgis2web, dihosting statis di GitHub Pages.</p></article></div><div class="formula-grid"><div class="formula-rs"><small>KEPADATAN UMKM</small><h3>Dᵢ = Uᵢ / Aᵢ</h3><p>Uᵢ = jumlah unit usaha terdata pada zona, Aᵢ = luas efektif zona (km²). Jika luas dalam m², bagi dengan 1.000.000 terlebih dahulu. Agregasi antarring hanya valid jika tidak tumpang tindih; gunakan jumlah UMKM dibagi jumlah luas, bukan rata-rata kepadatan.</p></div><div class="formula-rs"><small>LOCATION QUOTIENT (BERSYARAT)</small><h3>LQᵢ = (Uᵢ / Tᵢ) ÷ (Uᴿ / Tᴿ)</h3><p>U = kategori UMKM, T = total populasi usaha yang konsisten. LQ &gt; 1 berarti proporsi relatif lebih tinggi. Jangan gunakan BCAI sebagai penyebut; LQ tidak mengukur eksklusi ekonomi.</p></div></div></div></div></section><section class="section guide-section" id="sumber"><div class="wrap"><div class="section-head"><div class="eyebrow">Transparansi penelitian</div><h2>Sumber, batasan &amp; pustaka.</h2><p>Sumber, batasan, dan pustaka penelitian ini sebagai berikut.</p></div><div class="textcols"><article class="card"><h3>Sumber data</h3><ul class="src-list">
+<li>Titik transportasi umum Jakarta eksisting, jalur transportasi umum Jakarta, dan batas administrasi kelurahan DKI Jakarta: <a href="https://jakartasatu.jakarta.go.id/geoportal/tentang" rel="noopener" target="_blank">Jakarta Satu</a>, Pemprov DKI Jakarta (layanan FeatureServer geoportal DPMPTSP).</li>
+<li>UMKM terdata: <a href="https://data.go.id/dataset/dataset/data-usaha-kecil-dan-menengah-ukm" rel="noopener" target="_blank">Data Usaha Kecil dan Menengah (UKM)</a> dan Jakarta Satu.</li>
+<li>Data UMKM dipublikasikan sebagai agregat zona. Nama pemilik, nomor kontak, dan alamat privat tidak ditampilkan.</li>
+<li>Peta dasar daring: atribusi masing-masing penyedia tampil pada peta.</li>
+</ul><p>Basemap sesuai pilihan aktif, dengan atribusi penyedia di peta. Tautan sumber merupakan rujukan katalog.</p><h3>Atribusi</h3><p>Seluruh data yang digunakan bersifat open access (OA).</p><h3>Batasan penelitian</h3><ul class="limit-list">
+<li>Radius adalah jarak lurus, bukan jangkauan berjalan kaki aktual.</li>
+<li>Kepadatan dihitung dari UMKM terdata, bukan seluruh usaha di lapangan.</li>
+<li>Jumlah stasiun kecil, sehingga perbandingan bersifat deskriptif tanpa klaim signifikansi statistik.</li>
+<li>Antarstasiun, zona dapat tumpang tindih. Jumlah UMKM antarstasiun tidak dijumlahkan sebagai total unik.</li>
+<li>Temuan tidak menggantikan kajian lapangan dan tidak membuktikan hubungan sebab akibat.</li>
+</ul></article><article class="card refs"><h3>Daftar pustaka</h3><ul class="ref-list">
+<li>Bertolini, L. (1999). Spatial development patterns and public transport. <i>Planning Practice &amp; Research, 14</i>(2), 199–210. <a href="https://doi.org/10.1080/02697459915724" rel="noopener" target="_blank">doi</a></li>
+<li>Fatmawati, T. N., Purnomo, A. B., &amp; Wijayanto, P. (2025). Analisis konektivitas pejalan kaki dan entropi tata guna lahan pada lima simpul transit di kawasan TOD Dukuh Atas. <i>Jurnal Lingkungan Binaan Indonesia, 14</i>(3). <a href="https://doi.org/10.32315/jlbi.v14i3.493" rel="noopener" target="_blank">doi</a></li>
+<li>Kang, H., &amp; Miwa, T. (2025). Systematic review and methodological comparison of TOD typologies based on the node-place model. <i>Journal of Transport Geography, 128</i>, 104373. <a href="https://doi.org/10.1016/j.jtrangeo.2025.104373" rel="noopener" target="_blank">doi</a></li>
+<li>Kopczewska, K., Kubara, M., &amp; Kopyt, M. (2024). Population density as the attractor of business to the place. <i>Scientific Reports, 14</i>, 22234. <a href="https://doi.org/10.1038/s41598-024-73341-8" rel="noopener" target="_blank">doi</a></li>
+<li>Widita, A., Ikaputra, &amp; Widyastuti, D. T. (2025). TOD-related features and station-level ridership: Insights from the Jakarta Metropolitan Area, Indonesia. <i>Public Transport, 17</i>, 505–527. <a href="https://doi.org/10.1007/s12469-024-00369-4" rel="noopener" target="_blank">doi</a></li>
+</ul><p>Referensi tersebut menjadi dasar pengembangan kajian ini.</p></article></div></div></section><div class="wrap cta-wrap"><div class="cta-band"><div><h2>Mulai membaca ruang kota.</h2><p>Buka halaman khusus WebGIS untuk menjelajahi stasiun, indikator kawasan dan ekonomi lokal.</p></div><a class="btn" href="#dashboard">Buka dashboard WebGIS ↗</a></div></div></div><div hidden="" id="dashboardView"><section class="dashboard" id="dashboard"><div class="wrap"><div class="view-back"><a class="btn small ghost" href="#beranda">← Kembali ke beranda</a></div><div class="dash-heading"><div><div class="eyebrow">Spatial decision support / Dashboard</div><h2>RuangSimpul — Observatorium kawasan transit</h2><p>Abstrak: WebGIS ini mengevaluasi karakteristik simpul transportasi, fungsi kawasan, serta distribusi UMKM terdata di Jakarta Pusat untuk mendukung arahan pengembangan ekonomi lokal. Pilih stasiun dan pita jarak untuk membaca atribut hasil ekspor QGIS. Data dasar bersumber dari geoportal Jakarta Satu melalui QGIS.</p></div><span class="pill">QGIS 3.42 + qgis2web / Leaflet</span></div><div class="controls"><label>Pencarian nama stasiun<input id="search" list="stationNames" placeholder="Ketik nama stasiun…" type="search"/><datalist id="stationNames"></datalist></label><label>Stasiun<select id="station"><option value="">Pilih stasiun</option></select></label><label>Pita jarak<select id="ring"><option value="">Pilih zona</option></select></label><button class="btn" id="find">Cari / fokus peta</button><button class="btn ghost" id="reset">Reset</button></div><div class="status" id="status" role="status">Memuat layer hasil ekspor qgis2web…</div>
+<div class="kpis"><div class="kpi"><label>Node · skor sumber</label><strong id="nodeK">—</strong><small>Node_Analy · per stasiun</small></div><div class="kpi"><label>Place · skor sumber</label><strong id="placeK">—</strong><small>Place_Anal · karakteristik fungsi kawasan</small></div><div class="kpi"><label>UMKM terdata</label><strong id="umkmK">—</strong><small>N_UMKM · jumlah usaha tercatat pada zona</small></div><div class="kpi"><label>Kepadatan UMKM</label><strong id="densityK">—</strong><small>Den_UMKM / hasil cek jumlah ÷ luas</small></div></div><div class="zero-note" id="zeroNote">Kebijakan data: atribut numerik yang benar-benar NULL pada baris tersedia ditampilkan sebagai 0 (imputasi). Nilai yang tidak ditemukan, konflik, atau pembagi tidak valid ditandai —, bukan nol. Angka imputasi bukan hasil pengukuran.</div>
+<div class="workspace"><div class="mapcard"><div class="maphead"><div><strong>Peta kawasan transit Jakarta Pusat</strong><br/><small>Layer, legenda, skala, popup dan pengukuran</small></div><button class="btn small ghost" id="homeMap" type="button">Cakupan awal</button></div><div class="tileinfo" id="tileInfo" role="status">Menyiapkan peta dasar…</div><div class="mapframe"><div aria-label="Peta interaktif RuangSimpul" id="map"></div><div class="map-error" hidden="" id="mapError"></div><div aria-label="Peralatan peta" class="map-toolbar" role="toolbar"><button aria-controls="panel-base" aria-label="Peta dasar" aria-pressed="false" class="map-tool" id="tool-base" title="Peta dasar" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m3 5 6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17M15 5v17"></path></svg></button><button aria-controls="panel-layers" aria-label="Layer dan legenda" aria-pressed="false" class="map-tool" id="tool-layers" title="Layer dan legenda" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5zM3 12l9 5 9-5M3 16l9 5 9-5"></path></svg></button><button aria-label="Alat ukur jarak dan luas" class="map-tool" id="tool-measure" title="Alat ukur jarak dan luas" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m3 15 12-12 6 6L9 21zM7 11l3 3M11 7l3 3M15 3l3 3"></path></svg></button><button aria-label="Perbesar peta" class="map-tool" id="tool-plus" title="Perbesar peta" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg></button><button aria-label="Perkecil peta" class="map-tool" id="tool-minus" title="Perkecil peta" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12h14"></path></svg></button><button aria-label="Lokasi saya" class="map-tool" id="tool-locate" title="Lokasi saya" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="7"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3"></path><circle cx="12" cy="12" r="2"></circle></svg></button><button aria-label="Cakupan awal" class="map-tool" id="tool-home" title="Cakupan awal" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m3 10 9-7 9 7v10H3zM9 20v-7h6v7"></path></svg></button></div><section aria-label="Layer peta dan legenda" class="map-float" hidden="" id="panel-layers"><div class="float-head"><h3>Layer peta &amp; legenda</h3><button aria-label="Tutup panel layer" class="float-close" data-close="layers" type="button">×</button></div><div class="float-body"><p class="base-note">Centang layer untuk menampilkannya. Simbol di samping nama sesuai warna dan bentuk objek pada peta.</p><div id="layerList"></div><div id="inspectSlot"><div class="maptools"><label>Layer untuk inspeksi<select aria-label="Layer yang akan diperiksa" id="inspectLayer"></select></label><button class="btn small" id="activateLayer" type="button">Aktifkan layer</button></div></div></div></section><section aria-label="Peta dasar" class="map-float" hidden="" id="panel-base"><div class="float-head"><h3>Peta dasar</h3><button aria-label="Tutup panel peta dasar" class="float-close" data-close="base" type="button">×</button></div><div class="float-body"><div class="base-grid" id="baseGrid"></div><p class="base-note">Pratinjau skematik jenis peta. Tile aktual dan atribusi ditampilkan pada peta utama. Jika layanan gagal, basemap alternatif dicoba otomatis.</p><div id="baseSlot"><label hidden="">Basemap<select aria-label="Pilihan basemap" id="baseChoice"></select></label><button class="btn small ghost" hidden="" id="locate" type="button">Lokasi saya</button></div></div></section><div aria-label="Skala jarak peta" class="rs-scale" hidden="" id="rsScale"><div id="rsScaleText">Skala</div><div class="rs-scale-line" id="rsScaleLine"></div></div></div><div class="mapfoot">Pilih ikon peta dasar atau layer di sisi kanan. Centang layer, lalu klik objek untuk membuka popup atribut. Satu layer poligon tematik diaktifkan pada satu waktu agar objek tidak bertumpuk. Skala dinamis (meter/km) ada di kiri bawah; alat ukur tersedia di kiri atas dan toolbar. Radius merupakan jarak lurus. Basemap daring membutuhkan koneksi dan izin penggunaan; atribusi penyedia ditampilkan pada peta.</div></div></div><section aria-labelledby="aiTitle" class="card ai-card" id="asisten"><div class="ai-head"><div><div class="eyebrow">Asisten edukasi / RuangSimpul</div><h3 id="aiTitle">Tanya RuangSimpul</h3><p class="muted">Bingung dengan Node, Place, LQ, atau cara membaca peta? Ajukan pertanyaan dalam bahasa sehari-hari.</p></div><span class="pill" id="aiModeLabel">Kamus lokal</span></div><div aria-label="Contoh pertanyaan" class="ai-suggestions"><button class="ai-chip" data-question="Apa itu Node dan Place?" type="button">Node &amp; Place</button><button class="ai-chip" type="button" data-question="Apa rekomendasi pengembangan zona terpilih?">Apa rekomendasi zona ini?</button><button class="ai-chip" data-question="Bagaimana membaca kepadatan UMKM?" type="button">Kepadatan UMKM</button><button class="ai-chip" data-question="Apa arti Location Quotient?" type="button">Apa itu LQ?</button><button class="ai-chip" data-question="Jelaskan data zona yang sedang saya pilih." type="button">Jelaskan zona ini</button><button class="ai-chip" data-question="Bagaimana cara membaca peta dan popup?" type="button">Cara membaca peta</button></div><div aria-live="polite" class="ai-messages" id="aiMessages" role="log"><div class="chat assistant"><b>Asisten RuangSimpul · kamus lokal</b><p>Halo! Saya dapat membantu menjelaskan istilah dan membaca indikator zona yang Anda pilih. Mode kamus lokal bekerja tanpa API. Untuk tanya jawab generatif, aktifkan Gemini pada pengaturan di bawah.</p></div></div><form class="ai-form" id="aiForm"><label class="sr-only-rs" for="aiQuestion">Pertanyaan</label><textarea id="aiQuestion" maxlength="1000" placeholder="Contoh: Apa bedanya Node Index dan Place Index?" required="" rows="2"></textarea><button class="btn" id="aiSend" type="submit">Kirim ↗</button></form><div class="ai-footer"><small id="aiStatus" role="status">Mode lokal · tidak mengirim data ke luar.</small><button class="btn ghost small" id="aiClear" type="button">Hapus percakapan</button></div><details class="ai-settings"><summary>Pengaturan Gemini (opsional)</summary><p>Untuk demo pribadi, masukkan API key baru saat runtime. Key tidak disimpan ke HTML, localStorage, atau GitHub. Jangan masukkan key milik orang lain. Untuk AI publik, gunakan proxy server dengan secret di backend.</p><label>Mode asisten<select id="aiMode"><option value="local">Kamus lokal (tanpa API)</option><option value="gemini">Gemini · demo pribadi</option><option value="proxy">Gemini · proxy server</option></select></label><p class="datahint">Gemini siap dikonfigurasi. Mode lokal berjalan tanpa key; untuk akses AI publik otomatis, gunakan endpoint proxy dengan key server-side. Tidak ada key rahasia di file ini.</p><div hidden="" id="aiKeySettings"><label>API key Gemini (sesi ini saja)<input autocomplete="off" id="geminiKey" placeholder="Masukkan API key baru" spellcheck="false" type="password"/></label><small>Untuk demo, masukkan key baru hanya selama sesi. Jangan menaruh key dalam HTML atau GitHub. Key dapat terlihat oleh pemilik browser.</small></div><div hidden="" id="aiProxySettings"><label>URL proxy HTTPS<input id="aiProxy" placeholder="https://.../api/chat" type="url"/></label><small>Untuk pengunjung umum, masukkan URL proxy HTTPS yang menyimpan key sebagai secret di server. GitHub Pages hanya menjalankan frontend; proxy belum di-deploy.</small></div><label class="checkrow" hidden="" id="aiConsentRow"><input id="aiConsent" type="checkbox"/>Saya setuju pertanyaan dan ringkasan agregat zona terpilih dikirim ke layanan AI. Jangan masukkan data pribadi.</label><p><small>AI dapat salah. Jawaban bukan hasil analisis baru atau keputusan resmi. <a href="https://ai.google.dev/gemini-api/docs/api-key" rel="noopener" target="_blank">Dokumentasi API key</a>.</small></p></details></section><aside class="sidebar analysis-panels"><section class="card"><h3>Informasi objek peta</h3><p class="datahint">Klik objek titik, garis, atau poligon. Popup dan rincian atribut tampil di sini. Pilih layer inspeksi jika objek bertumpuk.</p><div class="empty detailpanel" id="featureDetail">Belum ada objek diklik.</div></section><section class="card"><h3>Profil zona terpilih</h3><div class="labelmini" id="zoneName">Pilih stasiun dan zona.</div><div class="empty" id="metrics">Belum ada zona dipilih.</div></section><section class="card"><h3>Distribusi UMKM menurut jarak</h3><div class="empty" id="ringChart">Pilih stasiun.</div><small>Kepadatan ditampilkan dari N_UMKM / area_km2 jika valid; Den_UMKM sumber tetap diperlihatkan. Bukan bukti distance decay kausal.</small></section><section class="card"><h3>Arahan pengembangan</h3><div class="empty" id="insight">Pilih stasiun untuk membaca indikator yang tersedia.</div><small>Arahan berbasis pembanding internal studi; bukan penetapan kebijakan. Validasi lapangan tetap diperlukan.</small></section></aside>
+<div class="bottomgrid"><section class="card"><h3>Perbandingan zona</h3><p class="muted">Satu baris per stasiun–pita jarak. Nilai berulang yang identik tidak dijumlahkan. Nilai berbeda pada zona yang sama ditandai konflik.</p><div class="tablewrap"><table class="rs"><thead><tr><th>Zona</th><th>UMKM</th><th>Luas km²</th><th>UMKM/km²</th><th>Place</th></tr></thead><tbody id="comparison"><tr><td colspan="5">Pilih stasiun.</td></tr></tbody></table></div></section><section class="card lq"><h3>Location Quotient (opsional)</h3><p class="muted">LQ = (Uᵢ / Tᵢ) ÷ (Uᴿ / Tᴿ). Total seluruh unit usaha tidak terverifikasi dalam ekspor. N_Buscom maupun BCAI tidak otomatis merupakan penyebut yang sah.</p><div class="lqgrid"><label>UMKM zona (Uᵢ)<input id="lu" min="0" placeholder="Jumlah" step="1" type="number"/></label><label>Total usaha zona (Tᵢ)<input id="lt" min="1" placeholder="Jumlah" step="1" type="number"/></label><label>UMKM referensi (Uᴿ)<input id="lru" min="1" placeholder="Jumlah" step="1" type="number"/></label><label>Total usaha referensi (Tᴿ)<input id="lrt" min="1" placeholder="Jumlah" step="1" type="number"/></label></div><label class="checkrow"><input id="lqConfirm" type="checkbox"/>Saya telah memeriksa bahwa kategori, periode, cakupan data dan wilayah referensi konsisten; UMKM merupakan bagian dari total usaha.</label><button class="btn small" id="calcLQ">Hitung LQ</button> <button class="btn small ghost" id="clearLQ">Hapus</button><div aria-live="polite" class="lqoutput" id="lqResult"><strong>—</strong><br/>Belum tersedia penyebut yang terverifikasi.</div><small>Perhitungan manual bersyarat ini tidak otomatis menjadi hasil penelitian atau layer peta.</small></section></div><section aria-label="Panduan indikator" id="pengetahuan"><div class="section-head dashboard-glossary-head"><div class="eyebrow">Knowledge center</div><h2>Kenali istilah pada peta.</h2><p>Penjelasan sederhana untuk memahami indikator, metode, dan batasan hasil analisis.</p></div><div class="knowledge"><article><h3>Node · kekuatan simpul</h3><p>Skor sumber yang menggambarkan karakteristik simpul transportasi, misalnya moda dan akses jalan. Bukan jumlah penumpang.</p></article><article><h3>Place · karakteristik kawasan</h3><p>Skor hasil olah lingkungan terbangun dan fungsi kawasan. Skala dan bobot sumber perlu diperiksa, termasuk BCR jika pernah digunakan.</p></article><article><h3>UMKM &amp; kepadatan</h3><p>N_UMKM = jumlah unit tercatat; kepadatan = N_UMKM dibagi luas zona km². Tidak menunjukkan omzet, jumlah pelanggan atau seluruh usaha informal.</p></article><article><h3>Jaringan &amp; persimpangan</h3><p>Road_Dens dan Int_Dens membantu membaca struktur konektivitas jalan. Tidak mengukur waktu tempuh atau kualitas trotoar secara langsung.</p></article><article><h3>Bangunan &amp; guna lahan</h3><p>Bldg_Dens menunjukkan intensitas bangunan. Entropy_H membaca keragaman fungsi lahan; semakin beragam pada definisi kategori yang sama, umumnya semakin tinggi entropinya.</p></article><article><h3>Pita jarak &amp; LQ</h3><p>Pita 0–800 m adalah jarak geometris dari stasiun. LQ mengukur spesialisasi relatif dengan penyebut valid; bukan bukti eksklusi ekonomi.</p></article></div></section></div></section></div></main><footer class="footer"><div class="wrap"><span>RuangSimpul © 2026 · Noka Kusuma Maharani / NPM 2406350860</span><span>WebGIS pendidikan</span></div></footer>
+<noscript><div class="js-warning">JavaScript diperlukan untuk menjalankan WebGIS.</div></noscript>
+<script>
+(()=>{'use strict';const img=document.getElementById('profilePhoto');const fallback=document.getElementById('photoPlaceholder');if(!img||!fallback)return;const showPhoto=()=>{img.hidden=false;fallback.hidden=true;};const showFallback=()=>{img.hidden=true;fallback.hidden=false;};img.addEventListener('load',showPhoto);img.addEventListener('error',showFallback);if(img.complete&&img.naturalWidth)showPhoto();else if(img.complete)showFallback();})();
+</script><script src="js/qgis2web_expressions.js"></script><script src="js/leaflet.js"></script><script src="js/leaflet-measure.js"></script><script src="data/Kelurahan_Jakpus_1.js"></script><script src="data/Intersection_Density_2.js"></script><script src="data/Buffer_Eco_3.js"></script><script src="data/Buffer_Economic_4.js"></script><script src="data/BuildingDensity_5.js"></script><script src="data/Entropy_6.js"></script><script src="data/Place_Analysis_7.js"></script><script src="data/Node_Analysis_8.js"></script><script src="data/Rel_9.js"></script><script src="data/Road_Density_10.js"></script><script src="data/Stasiun_11.js"></script><script>
+'use strict';
+const $=id=>document.getElementById(id), fmt=(n,d=2)=>Number.isFinite(n)?n.toLocaleString('id-ID',{maximumFractionDigits:d}):'—';
+const num=v=>{if(typeof v==='number')return Number.isFinite(v)?v:null;if(typeof v!=='string'||!v.trim())return null;let t=v.trim();if(/^[-+]?\d+,\d+$/.test(t))t=t.replace(',','.');return /^[-+]?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?$/i.test(t)&&Number.isFinite(Number(t))?Number(t):null;};
+const esc=v=>String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s??'').normalize('NFKC').trim().toLocaleLowerCase('id').replace(/\s+/g,' ');
+const numericKeys=new Set(['node_analy','node_index','place_anal','place_index','n_umkm','den_umkm','area_km2','area_m2','area_km²','int_dens','jml_simpan','bldg_dens','jml_bldg','road_dens','panjang_j','entropy_h','prop_pi','ent_part','bai','cai','bcai','n_bus','n_com','n_buscom','den_bus','den_com','den_buscom','n_business','n_commerci','den_busine','den_commer','jumlah_pdk','kepadatan','luas','luaswh','luas_s','jmlrel','distance','den_econ2','pop_estimasi','pop_den','tod_indeks','entropy_h_','pop_den_su','n_support','den_fasili','n_moda','ped_den','dist_arter','ped_total_']);
+const isExplicitNull=v=>v===null||(typeof v==='string'&&/^null$/i.test(v.trim()));
+function lookup(p,...keys){let imputed=false;for(const k of keys){const actual=Object.keys(p).find(x=>x.toLowerCase()===k.toLowerCase());if(actual===undefined)continue;const v=p[actual];if(isExplicitNull(v)){if(numericKeys.has(actual.toLowerCase()))imputed=true;continue;}if(v!==undefined&&String(v).trim()!=='')return {value:v,imputed:false};}return {value:imputed?0:null,imputed};}
+const field=(p,...keys)=>lookup(p,...keys).value;
+const readData=k=>{let d=window[k];if(!d){try{switch(k){
+case 'json_Kelurahan_Jakpus_1': if(typeof json_Kelurahan_Jakpus_1!=='undefined')d=json_Kelurahan_Jakpus_1;break;
+case 'json_Intersection_Density_2': if(typeof json_Intersection_Density_2!=='undefined')d=json_Intersection_Density_2;break;
+case 'json_Buffer_Eco_3': if(typeof json_Buffer_Eco_3!=='undefined')d=json_Buffer_Eco_3;break;
+case 'json_Buffer_Economic_4': if(typeof json_Buffer_Economic_4!=='undefined')d=json_Buffer_Economic_4;break;
+case 'json_BuildingDensity_5': if(typeof json_BuildingDensity_5!=='undefined')d=json_BuildingDensity_5;break;
+case 'json_Entropy_6': if(typeof json_Entropy_6!=='undefined')d=json_Entropy_6;break;
+case 'json_Place_Analysis_7': if(typeof json_Place_Analysis_7!=='undefined')d=json_Place_Analysis_7;break;
+case 'json_Node_Analysis_8': if(typeof json_Node_Analysis_8!=='undefined')d=json_Node_Analysis_8;break;
+case 'json_Rel_9': if(typeof json_Rel_9!=='undefined')d=json_Rel_9;break;
+case 'json_Road_Density_10': if(typeof json_Road_Density_10!=='undefined')d=json_Road_Density_10;break;
+case 'json_Stasiun_11': if(typeof json_Stasiun_11!=='undefined')d=json_Stasiun_11;break;
+}}catch(e){console.warn(e);}}return d&&Array.isArray(d.features)?d:{type:'FeatureCollection',features:[]};};
+function props(k){return readData(k).features.map(f=>f.properties||{});}
+const stName=p=>String(field(p,'Name','Name_2','Name_3','Stasiun','station','nama_stasiun')??'').trim();
+function stationKey(v){return norm(v).replace(/\b(stasiun|station|mrt|krl|commuter line)\b/g,' ').replace(/[^\p{L}\p{N}]+/gu,' ').trim().replace(/\s+/g,' ');}
+function ringName(p){let v=field(p,'buffer_cla','buffer_class','buffer','ring','zona');if(v===null){let d=num(field(p,'Distance'));if([100,200,400,600,800].includes(d))v=d;}return String(v??'').trim();}
+function ringKey(v){let t=norm(v).replace(/[–—−]/g,'-');let a=t.match(/\d+(?:[.,]\d+)?/g);if(a&&a.length===2){let lo=num(a[0]),hi=num(a[1]);if([[0,100],[100,200],[200,400],[400,600],[600,800]].some(x=>x[0]===lo&&x[1]===hi))return lo+'–'+hi+' m';}if(a&&a.length===1&&/^(?:\s*buffer\s*)?\d+\s*(?:m|meter)?$/.test(t)){let hi=num(a[0]),i=[100,200,400,600,800].indexOf(hi);if(i>=0)return [0,100,200,400,600][i]+'–'+hi+' m';}return t;}
+const econ=props('json_Buffer_Eco_3'), nodes=props('json_Node_Analysis_8'), places=props('json_Place_Analysis_7'), stations=props('json_Stasiun_11');
+const nameMap=new Map();for(const p of [...stations,...econ,...places,...nodes]){const n=stName(p),k=stationKey(n);if(k&&!nameMap.has(k))nameMap.set(k,n);}const names=[...nameMap.values()].sort((a,b)=>a.localeCompare(b,'id'));
+const sameStation=(p,n)=>!!stationKey(n)&&['Name','Name_2','Name_3','Stasiun','station','nama_stasiun'].some(k=>stationKey(field(p,k))===stationKey(n));
+const sameRing=(p,r)=>!!ringKey(r)&&ringKey(ringName(p))===ringKey(r);
+function singleValue(rows,...keys){const vals=rows.map(p=>num(field(p,...keys))).filter(v=>v!==null);if(!vals.length)return null;return vals.every(v=>Math.abs(v-vals[0])<=1e-9*Math.max(1,Math.abs(v),Math.abs(vals[0])))?vals[0]:null;}
+function conflict(rows,...keys){return rows.map(p=>num(field(p,...keys))).filter(v=>v!==null).length>0&&singleValue(rows,...keys)===null;}
+function getRingRows(n,r){return econ.filter(p=>sameStation(p,n)&&sameRing(p,r));}
+function areaOf(p){const km=num(field(p,'area_km2','area_km²')),m=num(field(p,'area_m2'));return km!==null&&km>0?km:m!==null&&m>0?m/1e6:null;}
+function ringData(n,r){const rows=getRingRows(n,r),pr=places.filter(q=>sameStation(q,n)&&sameRing(q,r));const match=rows.length?rows:pr;let u=singleValue(match,'N_UMKM'),a=singleValue(match.map(p=>({a:areaOf(p)})),'a');let source=singleValue(match,'Den_UMKM');if(rows.length&&pr.length){if(u===null&&!conflict(rows,'N_UMKM'))u=singleValue(pr,'N_UMKM');if(a===null&&!conflict(rows.map(p=>({a:areaOf(p)})),'a'))a=singleValue(pr.map(p=>({a:areaOf(p)})),'a');if(source===null&&!conflict(rows,'Den_UMKM'))source=singleValue(pr,'Den_UMKM');}if(u!==null&&(!Number.isInteger(u)||u<0))u=null;if(a!==null&&a<=0)a=null;let place=singleValue(pr,'Place_Anal','Place_Index');let density=u!==null&&a!==null?u/a:null;const issue=conflict(match,'N_UMKM')||conflict(match.map(p=>({a:areaOf(p)})),'a')||conflict(pr,'Place_Anal','Place_Index');return {rows:match,u,a,density,source,place,issue,pr};}
+function ringOptions(n){return [...new Set([...econ,...places].filter(p=>sameStation(p,n)).map(p=>ringKey(ringName(p))).filter(Boolean))].sort((a,b)=>(parseFloat(a)||0)-(parseFloat(b)||0)||a.localeCompare(b));}
+function setOptions(select,items,placeholder){select.replaceChildren(new Option(placeholder,''),...items.map(x=>new Option(x,x)));}
+function calculateLQ(Ui,Ti,Ur,Tr){return [Ui,Ti,Ur,Tr].every(v=>Number.isInteger(v)&&v>=0)&&Ti>0&&Tr>0&&Ur>0&&Ui<=Ti&&Ur<=Tr?(Ui/Ti)/(Ur/Tr):null;}
+$('calcLQ').onclick=()=>{const v=calculateLQ(...['lu','lt','lru','lrt'].map(k=>num($(k).value)));$('lqResult').innerHTML=(!$('lqConfirm').checked||v===null)?'<strong>—</strong><br>Periksa data, penyebut dan konfirmasi kesesuaian.':'<strong>'+fmt(v,4)+'</strong><br>'+ (Math.abs(v-1)<1e-9?'Proporsi setara.':v>1?'Proporsi relatif lebih besar.':'Proporsi relatif lebih kecil.')+' Bukan ukuran inklusi atau eksklusi.';};
+$('clearLQ').onclick=()=>{['lu','lt','lru','lrt'].forEach(k=>$(k).value='');$('lqConfirm').checked=false;$('lqResult').innerHTML='<strong>—</strong><br>Belum tersedia penyebut yang terverifikasi.';};
+['lu','lt','lru','lrt','lqConfirm'].forEach(k=>$(k).addEventListener('input',()=>{$('lqResult').innerHTML='<strong>—</strong><br>Hitung ulang setelah perubahan data.';}));
+let map=null, selection=null, layerRegistry=[];
+// RuangSimpul v6 — rule-based descriptive diagnosis, not a new validated index.
+// One comparable value per station. Never sum overlapping station buffers.
+function rsObserved(rows,...keys){
+  const readings=rows.map(p=>lookup(p,...keys));
+  if(readings.some(x=>x.imputed))return null;
+  const vals=readings.map(x=>num(x.value)).filter(Number.isFinite);
+  if(!vals.length)return null;
+  return vals.every(v=>Math.abs(v-vals[0])<=1e-9*Math.max(1,Math.abs(v),Math.abs(vals[0])))?vals[0]:null;
+}
+function rsObservations(n,r){
+  const d=ringData(n,r), nr=nodes.filter(p=>sameStation(p,n));
+  const node=rsObserved(nr,'Node_Analy','Node_Index');
+  const place=rsObserved(d.pr,'Place_Anal','Place_Index');
+  // Reuse the actual row selection in ringData. A NULL -> 0 is display-only.
+  let ur=d.rows;
+  if(!ur.some(p=>lookup(p,'N_UMKM').value!==null)&&d.pr.length)ur=d.pr;
+  const rawU=rsObserved(ur,'N_UMKM');
+  const u=Number.isInteger(rawU)&&rawU>=0&&rawU===d.u?rawU:null;
+  const density=u!==null&&Number.isFinite(d.a)&&d.a>0&&Number.isFinite(d.density)?d.density:null;
+  return {node,place,u,density,d};
+}
+function rsCompare(value,cohort){
+  const vals=cohort.filter(Number.isFinite).sort((a,b)=>a-b), count=vals.length;
+  const median=count?((count%2)?vals[(count-1)/2]:(vals[count/2-1]+vals[count/2])/2):null;
+  if(!Number.isFinite(value))return {value,median,count,level:'invalid'};
+  if(count<3)return {value,median,count,level:'insufficient'};
+  const tol=1e-9*Math.max(1,Math.abs(value),Math.abs(median));
+  return {value,median,count,level:Math.abs(value-median)<=tol?'equal':value>median?'high':'low'};
+}
+const rsLevel={high:'Di atas median',low:'Di bawah median',equal:'Setara median',invalid:'Belum dapat dinilai',insufficient:'Pembanding terbatas'};
+function rsRecommendation(n,r){
+  const s=rsObservations(n,r);
+  const peers=[...new Set(names.map(stationKey))].map(k=>names.find(x=>stationKey(x)===k));
+  const nodesRef=peers.map(x=>rsObserved(nodes.filter(p=>sameStation(p,x)),'Node_Analy','Node_Index'));
+  const zonesRef=r?peers.map(x=>rsObservations(x,r)):[];
+  const a=rsCompare(s.node,nodesRef),b=rsCompare(s.place,zonesRef.map(x=>x.place)),c=rsCompare(s.u,zonesRef.map(x=>x.u)),e=rsCompare(s.density,zonesRef.map(x=>x.density));
+  const valid=x=>['high','low','equal'].includes(x.level);
+  const label=(x,d=2)=>fmt(x.value,d);
+  const interpretation=(x,key)=>{
+    if(x.level==='invalid')return 'Nilai tidak layak ditafsirkan (atribut kosong, imputasi, konflik, atau pembagi tidak valid).';
+    if(x.level==='insufficient')return 'Nilai terbaca, tetapi kurang dari 3 unit pembanding valid; tidak diberi kategori relatif.';
+    const phrases={node:{high:'Karakteristik simpul relatif lebih kuat daripada nilai tengah stasiun studi.',low:'Karakteristik simpul relatif lebih lemah daripada nilai tengah stasiun studi.',equal:'Karakteristik simpul berada pada nilai tengah stasiun studi.'},place:{high:'Skor fungsi kawasan relatif lebih tinggi pada pita jarak yang sama.',low:'Skor fungsi kawasan relatif lebih rendah pada pita jarak yang sama.',equal:'Skor fungsi kawasan setara nilai tengah pada pita jarak yang sama.'},u:{high:'Jumlah unit usaha tercatat relatif banyak pada pita jarak yang sama.',low:'Jumlah unit usaha tercatat relatif sedikit pada pita jarak yang sama.',equal:'Jumlah unit usaha tercatat setara nilai tengah.'},density:{high:'Konsentrasi usaha per km² relatif tinggi pada pita jarak yang sama.',low:'Konsentrasi usaha per km² relatif rendah pada pita jarak yang sama.',equal:'Konsentrasi usaha per km² setara nilai tengah.'}};
+    if((key==='u'||key==='density')&&x.value===0)return 'Tidak ada UMKM yang tercatat pada indikator ini (nol sumber, bukan imputasi). Tidak membuktikan tidak adanya usaha di lapangan.';
+    return phrases[key][x.level];
+  };
+  let transport='Periksa kelengkapan serta konsistensi skor Node dan Place sebelum memilih intervensi transportasi atau tata ruang.';
+  if(valid(a)&&valid(b)){
+    if(a.level==='low'&&b.level==='high')transport='Fokus konektivitas transit: evaluasi jalur pejalan kaki, penyeberangan, akses masuk stasiun dan integrasi moda pengumpan; fungsi kawasan relatif kuat dibandingkan simpul.';
+    else if(a.level==='high'&&b.level==='low')transport='Fokus fungsi kawasan: kaji pemanfaatan ruang yang sesuai RDTR, fasilitas pendukung, dan ruang usaha di sekitar simpul transit yang relatif kuat.';
+    else if(a.level==='low'&&b.level==='low')transport='Fokus perbaikan bertahap: audit akses stasiun dan fasilitas dasar kawasan terlebih dahulu; jangan langsung mengusulkan pembangunan besar tanpa kajian kebutuhan.';
+    else if(a.level==='high'&&b.level==='high')transport='Fokus pemeliharaan dan pengelolaan: jaga kualitas akses transit dan fungsi kawasan; kaji kapasitas, keselamatan, dan potensi konflik penggunaan ruang.';
+    else if(a.level==='low')transport='Fokus audit konektivitas simpul: periksa akses stasiun dan integrasi moda karena skor Node relatif rendah.';
+    else if(b.level==='low')transport='Fokus audit fungsi kawasan: periksa fasilitas pendukung dan pemanfaatan ruang karena skor Place relatif rendah.';
+    else transport='Fokus penguatan kualitas: tidak ada dimensi yang berada di bawah median; periksa kebutuhan spesifik sebelum mengalokasikan program baru.';
+  }else if(valid(a)&&a.level==='low')transport='Node relatif rendah: audit akses stasiun dan integrasi moda. Tunda diagnosis hubungan Node–Place sampai skor Place dapat dibandingkan.';
+  else if(valid(b)&&b.level==='low')transport='Place relatif rendah: audit fasilitas dan fungsi kawasan. Tunda diagnosis hubungan Node–Place sampai skor Node dapat dibandingkan.';
+  let economy='Verifikasi jumlah UMKM unik, cakupan pendataan dan luas efektif zona sebelum menentukan program ekonomi lokal.';
+  if(s.u===0&&s.density===0)economy='Nol usaha terdata: lakukan pemutakhiran inventaris usaha serta kajian permintaan dan kesesuaian ruang. Jangan menganggap wilayah kosong usaha atau langsung menambah lokasi usaha.';
+  else if(valid(c)&&valid(e)){
+    if(c.level==='high'&&e.level==='high')economy='Pertahankan basis UMKM yang relatif kuat: kaji kemitraan, akses pejalan kaki menuju usaha, ruang usaha yang sesuai dan dukungan keberlanjutan.';
+    else if(c.level==='low'&&e.level==='high')economy='Jumlah usaha relatif sedikit tetapi konsentrasinya tinggi: periksa luas zona dan kebutuhan kelompok usaha yang sudah ada; arahkan dukungan terfokus, bukan ekspansi massal.';
+    else if(c.level==='high'&&e.level==='low')economy='Jumlah usaha relatif banyak tetapi kepadatan rendah: periksa luas efektif dan persebaran titik secara rinci; kaji koneksi ke kelompok usaha, tanpa menyimpulkan bahwa usaha pasti tersebar.';
+    else if(c.level==='low'&&e.level==='low')economy='Jumlah dan kepadatan relatif rendah: audit cakupan pendataan, permintaan pasar, ruang yang sesuai dan hambatan akses sebelum merancang program aktivasi ekonomi.';
+    else if(c.level==='low'||e.level==='low')economy='Salah satu ukuran ekonomi relatif rendah: telusuri apakah perbedaannya terkait luas zona atau jumlah tercatat; kaji kebutuhan dukungan secara selektif.';
+    else economy='Jumlah dan kepadatan tidak berada di bawah median: kaji kebutuhan usaha yang ada dan pertahankan keterhubungannya dengan stasiun.';
+  }else if(valid(e))economy=e.level==='high'?'Kepadatan relatif tinggi: kaji dukungan bagi usaha yang terkonsentrasi. Jangan menyimpulkan skala total tanpa jumlah yang dapat dibandingkan.':'Kepadatan tidak melebihi median: kaji kebutuhan dan cakupan usaha, tanpa menilai skala total.';
+  else if(valid(c))economy='Jumlah UMKM dapat dibandingkan ('+rsLevel[c.level].toLowerCase()+'), tetapi kepadatan belum dapat dinilai; periksa luas sebelum menyimpulkan konsentrasi.';
+  let priority='Prioritas awal: lengkapi atau audit indikator yang belum dapat dibandingkan; gunakan data yang tersedia hanya untuk menyusun pertanyaan kajian.';
+  if(valid(a)&&valid(b)&&valid(c)&&valid(e)){
+    const econStrong=s.u>0&&(c.level==='high'||e.level==='high');
+    const econWeak=s.u===0||(c.level==='low'&&e.level==='low');
+    if(a.level==='low'&&b.level==='high')priority=econStrong?'Prioritas awal: hubungkan kawasan aktif dan UMKM eksisting dengan transit. Audit titik hambatan akses dan rute penghubung terlebih dahulu.':econWeak?'Prioritas awal: perbaiki konektivitas ke fungsi kawasan yang ada, sambil mengaudit inventaris UMKM dan kebutuhan pasar.':'Prioritas awal: audit akses transit menuju kawasan, lalu sesuaikan dukungan usaha dengan temuan distribusi UMKM.';
+    else if(a.level==='high'&&b.level==='low')priority=econStrong?'Prioritas awal: dukung usaha yang telah ada dan kaji fasilitas/ruang usaha di sekitar simpul yang relatif kuat.':econWeak?'Prioritas awal: kaji fungsi campuran dan potensi ruang usaha yang sesuai, dengan validasi permintaan sebelum aktivasi ekonomi.':'Prioritas awal: kaji fungsi kawasan dan akses UMKM menuju simpul yang sudah relatif kuat.';
+    else if(a.level==='low'&&b.level==='low')priority=econStrong?'Prioritas awal: lindungi keberlangsungan UMKM eksisting melalui audit akses dan fasilitas dasar secara bertahap.':econWeak?'Prioritas awal: pemutakhiran data serta perbaikan akses dan fasilitas dasar secara bertahap sebelum investasi ekonomi baru.':'Prioritas awal: perbaikan akses dan fasilitas dasar sesuai kebutuhan usaha yang terdata.';
+    else if(a.level==='high'&&b.level==='high')priority=econStrong?'Prioritas awal: pertahankan akses dan fungsi kawasan, serta perkuat kemitraan dan keberlanjutan UMKM yang sudah terkonsentrasi.':econWeak?'Prioritas awal: telusuri mengapa UMKM terdata relatif rendah di tengah skor transportasi dan kawasan yang kuat; cek cakupan, ruang dan permintaan, bukan langsung menyimpulkan eksklusi.':'Prioritas awal: jaga fungsi transit dan kawasan sambil mengevaluasi kebutuhan dukungan UMKM secara selektif.';
+    else if(a.level==='low')priority='Prioritas awal: audit konektivitas simpul, lalu sesuaikan program UMKM dengan jumlah dan kepadatan yang terdata.';
+    else if(b.level==='low')priority='Prioritas awal: audit fungsi dan fasilitas kawasan, dengan mempertimbangkan pola jumlah dan kepadatan UMKM.';
+    else priority=econWeak?'Prioritas awal: cek cakupan data dan kebutuhan ekonomi lokal; tidak ada skor Node atau Place di bawah median.':econStrong?'Prioritas awal: penguatan UMKM eksisting dan akses kawasan, tanpa menganggap kedua skor sebagai standar kecukupan layanan.':'Prioritas awal: pemeliharaan dan kajian kebutuhan spesifik; keempat indikator tidak menunjukkan pola relatif yang jelas untuk intervensi besar.';
+  }
+  const rows=[{name:'Node',x:a,shown:singleValue(nodes.filter(p=>sameStation(p,n)),'Node_Analy','Node_Index'),key:'node',digits:4,scope:'antarstasiun'}, {name:'Place',x:b,shown:s.d.place,key:'place',digits:4,scope:'pita yang sama'}, {name:'UMKM terdata',x:c,shown:s.d.u,key:'u',digits:0,scope:'pita yang sama'}, {name:'Kepadatan UMKM',x:e,shown:s.d.density??s.d.source,key:'density',digits:2,scope:'pita yang sama'}];
+  return {rows,transport,economy,priority,interpretation,label};
+}
+function rsRenderRecommendation(n,r){
+  const el=$('insight');
+  if(!n||!r){delete el.dataset.recommendation;el.className='empty';el.textContent='Pilih stasiun dan pita jarak untuk memperoleh diagnosis empat indikator.';return;}
+  const rec=rsRecommendation(n,r);
+  const {rows,transport,economy,priority,interpretation}=rec;
+  el.className='rs-rec';
+  el.innerHTML='<p class="rs-rec-context">'+esc(n)+' · '+esc(r)+'</p>'+rows.map(({name,x,shown,key,digits,scope})=>'<article class="rs-rec-item"><div class="rs-rec-top"><strong>'+esc(name)+'</strong><strong>'+esc(fmt(shown,digits))+(key==='density'&&Number.isFinite(x.value)?' /km²':'')+'</strong></div><div class="rs-rec-level '+(validLevel(x.level)?'rs-rec-'+x.level:'')+'">'+esc(rsLevel[x.level])+'</div><div class="rs-rec-meta">'+(x.count>=3?'Median '+esc(fmt(x.median,digits))+' · ':'')+x.count+' nilai valid · '+esc(scope)+'</div><p>'+esc(interpretation(x,key))+'</p></article>').join('')+'<div class="rs-rec-action"><strong>Transportasi &amp; tata ruang</strong><p>'+esc(transport)+'</p><strong>Ekonomi lokal</strong><p>'+esc(economy)+'</p></div><div class="rs-rec-priority"><strong>Prioritas arahan</strong><p>'+esc(priority)+'</p></div><details class="rs-rec-method"><summary>Bagaimana rekomendasi dibuat?</summary><p>Query lokal membandingkan nilai aktual dengan median internal studi (termasuk zona terpilih bila valid). Node: satu skor per stasiun; Place, jumlah UMKM dan kepadatan: satu nilai per stasiun pada pita jarak yang sama. Minimum 3 nilai valid per indikator. Nilai di atas/setara/di bawah median bukan standar pelayanan atau uji statistik. Nol imputasi, konflik dan nilai tidak valid dikeluarkan dari diagnosis. Kepadatan hanya diklasifikasi jika dihitung dari jumlah dan luas efektif. Buffer tumpang tindih tidak dijumlahkan. Aturan arahan merupakan heuristik transparan RuangSimpul, terinspirasi konsep Node–Place <a href="https://doi.org/10.1080/02697459915724" target="_blank" rel="noopener">Bertolini (1999)</a>, bukan rumus atau tipologi baku dari jurnal. Interpretasi bersyarat pada kesamaan definisi, skala dan cakupan data; tidak menunjukkan hubungan sebab-akibat.</p></details>';
+  // Stable plain-text context for the local assistant, also accessible to Gemini on opt-in.
+  el.dataset.recommendation=n+' · '+r+'\n'+rows.map(({name,x,shown,key,digits,scope})=>name+': '+fmt(shown,digits)+'; '+rsLevel[x.level]+(x.count>=3?' (median '+fmt(x.median,digits)+', n='+x.count+', '+scope+')':'')+'. '+interpretation(x,key)).join('\n')+'\nTransportasi dan tata ruang: '+transport+'\nEkonomi lokal: '+economy+'\n'+priority+'\nPembanding: median internal studi, minimal 3 nilai valid; bukan standar kebijakan atau tipologi baku.';
+}
+function validLevel(x){return ['high','low','equal'].includes(x);}
+
+function updateDashboard(){const n=$('station').value,r=$('ring').value, d=ringData(n,r), node=singleValue(nodes.filter(p=>sameStation(p,n)),'Node_Analy','Node_Index');$('nodeK').textContent=fmt(node,4);$('placeK').textContent=fmt(d.place,4);$('umkmK').textContent=fmt(d.u,0);$('densityK').textContent=fmt(d.issue?d.density:(d.density??d.source));const nodeRows=nodes.filter(p=>sameStation(p,n));const imputedFields=[];if(node===0&&nodeRows.some(p=>lookup(p,'Node_Analy','Node_Index').imputed))imputedFields.push('Node');if(d.place===0&&d.pr.some(p=>lookup(p,'Place_Anal','Place_Index').imputed))imputedFields.push('Place');if(d.u===0&&[...d.rows,...d.pr].some(p=>lookup(p,'N_UMKM').imputed))imputedFields.push('Jumlah UMKM');if(d.source===0&&[...d.rows,...d.pr].some(p=>lookup(p,'Den_UMKM').imputed))imputedFields.push('Kepadatan sumber');$('zeroNote').textContent='Atribut numerik NULL pada baris tersedia dinormalisasi menjadi 0 (imputasi). Tanda — = tidak ditemukan, konflik, atau pembagi tidak valid.'+(imputedFields.length?' Imputasi pada pilihan saat ini: '+imputedFields.join(', ')+'.':' Tidak ada imputasi pada indikator inti pilihan ini yang terdeteksi.');$('densityK').nextElementSibling.textContent=d.density!==null?'unit terdata/km² · jumlah ÷ luas':d.source!==null?'Den_UMKM · satuan sumber belum diverifikasi':'Jumlah dan luas belum cocok';$('zoneName').textContent=n?(n+' · '+(r||'Pilih zona')):'Pilih stasiun dan zona.';
+let message=!n?'Pilih stasiun untuk melihat indikator.':!r?'Pilih zona untuk membaca agregat.':d.issue?'Ada nilai berbeda pada identitas zona yang sama. Nilai konflik tidak diagregasi. Klik objek untuk melihat atribut aslinya.':!d.rows.length?'Zona belum cocok dengan atribut sumber.':'Nilai berdasarkan atribut ekspor. Baris identik tidak dijumlahkan. Nol dapat berarti nilai asli nol atau NULL yang diimputasi; lihat catatan imputasi.';
+$('metrics').className='';$('metrics').innerHTML='<div class="metricrow"><span>Luas zona (km²)</span><strong>'+fmt(d.a,4)+'</strong></div><div class="metricrow"><span>Kepadatan lama (satuan sumber)</span><strong>'+fmt(d.source)+'</strong></div><div class="metricrow"><span>Jumlah baris zona</span><strong>'+d.rows.length+'</strong></div><div class="metricrow"><span>Baris Place yang cocok</span><strong>'+d.pr.length+'</strong></div><small>'+esc(message)+'</small>';
+const rr=ringOptions(n).map(r=>({r,...ringData(n,r)})), max=Math.max(0,...rr.map(d=>d.density??0));$('ringChart').className=rr.length?'':'empty';$('ringChart').innerHTML=rr.length?rr.map(x=>'<div class="barrow"><div class="bartext"><span>'+esc(x.r)+'</span><strong>'+fmt(x.density)+'</strong></div><div class="bartrack"><div class="barfill" style="width:'+(max>0&&x.density!==null?Math.min(100,x.density/max*100):0)+'%"></div></div></div>').join(''):'Tidak ada data zona yang cocok.';
+$('comparison').innerHTML=rr.length?rr.map(x=>'<tr><td>'+esc(x.r)+'</td><td>'+fmt(x.u,0)+'</td><td>'+fmt(x.a,4)+'</td><td>'+fmt(x.density)+'</td><td>'+fmt(x.place,4)+'</td></tr>').join(''):'<tr><td colspan="5">Tidak ada data zona.</td></tr>';
+rsRenderRecommendation(n,r);if(map)drawSelection(n,r);}
+function chooseStation(n,r){if(!names.includes(n)){const v=names.find(x=>stationKey(x)===stationKey(n));if(!v)return false;n=v;}$('station').value=n;$('search').value=n;setOptions($('ring'),ringOptions(n),'Pilih zona');const options=ringOptions(n);const v=r?options.find(x=>ringKey(x)===ringKey(r)):null;$('ring').value=v||options.find(x=>{const d=ringData(n,x);return d.u!==null&&d.place!==null;})||options.find(x=>{const d=ringData(n,x);return d.u!==null||d.place!==null;})||options[0]||'';updateDashboard();return true;}
+function drawSelection(n,r){if(selection){map.removeLayer(selection);selection=null;}if(!n)return;const fs=readData('json_Buffer_Eco_3').features.filter(f=>sameStation(f.properties||{},n)&&(!r||sameRing(f.properties||{},r)));if(fs.length)selection=L.geoJSON({type:'FeatureCollection',features:fs},{pane:'selectionPane',interactive:false,bubblingMouseEvents:false,style:{color:'#171717',weight:3,dashArray:'6 4',fill:false}}).addTo(map);}
+function focusMap(){if(!map)return;const n=$('station').value;if(!n)return;if(selection&&selection.getBounds().isValid()){map.fitBounds(selection.getBounds(),{padding:[22,22],maxZoom:17});return;}const stationLayer=layerRegistry.find(x=>x.label==='Stasiun')?.layer;if(!stationLayer)return;const fs=stationLayer.getLayers().filter(l=>sameStation(l.feature?.properties||{},n));if(fs.length){const b=L.featureGroup(fs).getBounds();if(b.isValid())map.fitBounds(b,{maxZoom:16,padding:[30,30]});}}
+setOptions($('station'),names,'Pilih stasiun');$('stationNames').replaceChildren(...names.map(n=>{let o=document.createElement('option');o.value=n;return o;}));$('station').onchange=()=>{if($('station').value){chooseStation($('station').value);focusMap();}else{$('search').value='';setOptions($('ring'),[],'Pilih zona');updateDashboard();}};$('ring').onchange=()=>{updateDashboard();focusMap();};$('find').onclick=()=>{const q=norm($('search').value);if(q){const matches=names.filter(n=>norm(n).includes(q)), exact=matches.find(n=>norm(n)===q);if(exact||matches.length===1)chooseStation(exact||matches[0]);else{$('status').textContent=matches.length?'Beberapa stasiun cocok. Pilih nama lengkap dari daftar.':'Stasiun tidak ditemukan.';return;}}focusMap();};$('search').addEventListener('keydown',e=>{if(e.key==='Enter')$('find').click();});$('reset').onclick=()=>{$('station').value='';$('search').value='';setOptions($('ring'),[],'Pilih zona');updateDashboard();if(map)fitStudy();};
+const explain={"Batas kelurahan":"Konteks administrasi dan demografi; bukan batas jangkauan pelayanan stasiun.","Kepadatan persimpangan":"Indikator struktur jaringan jalan; bukan penilaian keselamatan pejalan kaki.","UMKM per zona":"Jumlah UMKM terdata dan kepadatan pada pita jarak. Tidak mengukur omzet atau kesejahteraan.","Aglomerasi bisnis (pendukung)":"Indeks sumber menggambarkan konsentrasi ekonomi relatif; formula dan asal data perlu diaudit sebelum interpretasi.","Kepadatan bangunan":"Intensitas bangunan pada zona; tidak sama dengan luas lantai atau BCR.","Keragaman guna lahan":"Entropi mengukur keragaman kategori guna lahan menurut definisi sumber.","Place Analysis":"Skor sumber karakteristik kawasan. Periksa formula, satuan, BCR lama, dan bobot sebelum membandingkan.","Node Analysis":"Skor sumber karakteristik simpul transportasi dan akses. Tidak sama dengan jumlah penumpang.","Jalur kereta":"Jaringan rel yang memberi konteks keterhubungan stasiun.","Jaringan jalan / kepadatan":"Atribut jalan dan kepadatan jaringan dari hasil olah; tidak membuktikan kondisi trotoar.","Stasiun":"Simpul transit yang menjadi acuan zona jarak."};
+function attachPopup(feature,layer,title,fieldMap,clickSelect){const p=feature.properties||{};const fields={...fieldMap};if(ringName(p)){fields.buffer_cla='Pita jarak';fields.area_km2='Luas zona (km²)';fields.area_m2='Luas zona (m²)';}let rows=Object.entries(fields).map(([k,v])=>{const q=lookup(p,k),x=k==='Name'?stName(p):k==='buffer_cla'?ringName(p):q.value;return '<tr><th>'+esc(v)+'</th><td>'+esc(x===null||x===''?'—':typeof x==='number'?fmt(x,4):x)+(q.imputed?' <small title="NULL pada sumber, diisi nol">(imputasi)</small>':'')+'</td></tr>';}).join('');const content='<h3>'+esc(title)+'</h3><table>'+rows+'</table><p class="popupnote">'+esc(explain[title]||'Atribut dari ekspor QGIS.')+'</p>';layer.bindPopup(content,{maxWidth:325,maxHeight:300,autoPan:true});layer.on('click',()=>{if((clickSelect||ringName(p))&&stName(p))chooseStation(stName(p),ringName(p));$('featureDetail').className='detailpanel';$('featureDetail').innerHTML=content;});layer.on('popupopen',()=>{$('featureDetail').className='detailpanel';$('featureDetail').innerHTML=content;});if(layer.setStyle){layer.on('mouseover',()=>layer.setStyle({color:'#e5a900',weight:3}));layer.on('mouseout',()=>{for(const par of Object.values(layer._eventParents||{}))if(par.resetStyle)par.resetStyle(layer);});}}
+function makeStyle(k,c,t,feature){const base={pane:'pane_'+k,color:t==='line'?c:'#333',weight:t==='line'?2:1,opacity:.85,fillColor:c,fillOpacity:t==='polygon'?.27:.95,interactive:true};if(t==='point')return {...base,radius:k==='Stasiun_11'?6:5,weight:2};if(t==='line')return {...base,fill:false};if(k==='Kelurahan_Jakpus_1')return {...base,fillOpacity:.04,weight:1.2,dashArray:'4 3'};return base;}
+function fitStudy(){if(!map)return;let b=layerRegistry.find(x=>x.label==='Stasiun')?.layer.getBounds();if(b&&b.isValid())map.fitBounds(b.pad(.25),{maxZoom:14});else map.fitBounds([[-6.2399671,106.7377619],[-6.1163903,106.9392872]]);}
+function installScale(){const el=$('rsScale'),line=$('rsScaleLine'),label=$('rsScaleText');function update(){const size=map.getSize();if(size.x<50||size.y<30){el.hidden=true;return;}const px=Math.min(130,Math.max(40,Math.floor(size.x/4)));const y=Math.round(size.y/2);const a=map.containerPointToLatLng([0,y]),b=map.containerPointToLatLng([px,y]);const metres=map.distance(a,b);if(!Number.isFinite(metres)||metres<=0){el.hidden=true;return;}const pow=10**Math.floor(Math.log10(metres));const nice=[5,2,1].map(x=>x*pow).find(x=>x<=metres)||pow;line.style.width=Math.max(1,nice/metres*px)+'px';label.textContent=nice>=1000?fmt(nice/1000,3)+' km':fmt(nice,3)+' m';el.hidden=false;};map.on('move zoom resize viewreset',update);window.rsUpdateScale=update;update();} function initMap(){if(typeof L==='undefined')throw new Error('js/leaflet.js tidak ditemukan. Simpan index.html bersama folder ekspor asli.');map=L.map('map',{zoomControl:false,preferCanvas:false,scrollWheelZoom:false,minZoom:1,maxZoom:20}).setView([-6.19,106.83],12);map.attributionControl.setPrefix('<a href="https://github.com/qgis2web/qgis2web">qgis2web</a> · <a href="https://leafletjs.com">Leaflet</a> · <a href="https://qgis.org">QGIS</a>');L.control.zoom({position:'topleft'}).addTo(map);installScale();const titleControl=L.control({position:'topleft'});titleControl.onAdd=()=>{const el=L.DomUtil.create('div','rs-map-title');el.innerHTML='RuangSimpul<small>Kawasan transit Jakarta Pusat</small>';L.DomEvent.disableClickPropagation(el);return el;};titleControl.addTo(map);if(L.Control.Measure){const measureControl=new L.Control.Measure({position:'topleft',primaryLengthUnit:'meters',secondaryLengthUnit:'kilometers',primaryAreaUnit:'sqmeters',secondaryAreaUnit:'hectares'});measureControl.addTo(map);}const bounds_group=L.featureGroup();const imagery=L.tileLayer('https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxNativeZoom:19,maxZoom:20,attribution:'<a href="https://goto.arcgisonline.com/maps/World_Imagery">Esri World Imagery</a> · Esri, Vantor, Earthstar Geographics, GIS User Community'});const selectionPane=map.createPane('selectionPane');selectionPane.style.zIndex=420;selectionPane.style.pointerEvents='none';
+function pop_Kelurahan_Jakpus_1(feature,layer) { attachPopup(feature,layer,"Batas kelurahan",{"NAMOBJ": "Kelurahan", "WADMKC": "Kecamatan", "WADMKK": "Kota", "JUMLAH_PDK": "Jumlah penduduk", "KEPADATAN": "Kepadatan penduduk (satuan sumber)"}, false); }
+function style_Kelurahan_Jakpus_1_0(feature) {
+    return {
+        ...makeStyle("Kelurahan_Jakpus_1", "#A8E6D7", "polygon", feature),
+        color: "#238F83",
+        weight: 1.4,
+        opacity: 0.95,
+        fillColor: "#A8E6D7",
+        fillOpacity: 0.32,
+        dashArray: null
+    };
+}
+map.createPane('pane_Kelurahan_Jakpus_1');
+        map.getPane('pane_Kelurahan_Jakpus_1').style.zIndex = 401;
+        map.getPane('pane_Kelurahan_Jakpus_1').style['mix-blend-mode'] = 'normal';
+        var layer_Kelurahan_Jakpus_1 = new L.geoJson(readData("json_Kelurahan_Jakpus_1"), {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Kelurahan_Jakpus_1',
+            layerName: 'layer_Kelurahan_Jakpus_1',
+            pane: 'pane_Kelurahan_Jakpus_1',
+            onEachFeature: pop_Kelurahan_Jakpus_1,
+            style: style_Kelurahan_Jakpus_1_0,
+        });
+        bounds_group.addLayer(layer_Kelurahan_Jakpus_1);
+        map.addLayer(layer_Kelurahan_Jakpus_1);
+function pop_Intersection_Density_2(feature,layer) { attachPopup(feature,layer,"Kepadatan persimpangan",{"Name": "Stasiun", "buffer_cla": "Pita jarak", "jml_simpan": "Jumlah simpang", "Int_Dens": "Kepadatan persimpangan"}, false); }
+function style_Intersection_Density_2_0(feature) {
+    return {
+        ...makeStyle("Intersection_Density_2", "#B39DDB", "polygon", feature),
+        color: "#8063B3",
+        weight: 1.3,
+        opacity: 0.95,
+        fillColor: "#B39DDB",
+        fillOpacity: 0.40,
+        dashArray: null
+    };
+}
+map.createPane('pane_Intersection_Density_2');
+        map.getPane('pane_Intersection_Density_2').style.zIndex = 402;
+        map.getPane('pane_Intersection_Density_2').style['mix-blend-mode'] = 'normal';
+        var layer_Intersection_Density_2 = new L.geoJson(readData("json_Intersection_Density_2"), {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Intersection_Density_2',
+            layerName: 'layer_Intersection_Density_2',
+            pane: 'pane_Intersection_Density_2',
+            onEachFeature: pop_Intersection_Density_2,
+            style: style_Intersection_Density_2_0,
+        });
+        bounds_group.addLayer(layer_Intersection_Density_2);
+        
+function pop_Buffer_Eco_3(feature,layer) { attachPopup(feature,layer,"UMKM per zona",{"Name": "Stasiun", "buffer_cla": "Pita jarak", "area_km2": "Luas zona (km², sumber)", "N_UMKM": "UMKM terdata", "Den_UMKM": "Kepadatan UMKM (satuan sumber)", "jenis_moda": "Moda"}, true); }
+function style_Buffer_Eco_3_0(feature) { return makeStyle("Buffer_Eco_3", "#f6ce36", "polygon", feature); }
+map.createPane('pane_Buffer_Eco_3');
+        map.getPane('pane_Buffer_Eco_3').style.zIndex = 403;
+        map.getPane('pane_Buffer_Eco_3').style['mix-blend-mode'] = 'normal';
+        var layer_Buffer_Eco_3 = new L.geoJson(readData("json_Buffer_Eco_3"), {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Buffer_Eco_3',
+            layerName: 'layer_Buffer_Eco_3',
+            pane: 'pane_Buffer_Eco_3',
+            onEachFeature: pop_Buffer_Eco_3,
+            style: style_Buffer_Eco_3_0,
+        });
+        bounds_group.addLayer(layer_Buffer_Eco_3);
+        map.addLayer(layer_Buffer_Eco_3);
+function pop_Buffer_Economic_4(feature,layer) { attachPopup(feature,layer,"Aglomerasi bisnis (pendukung)",{"Name": "Stasiun", "buffer_cla": "Pita jarak", "N_Business": "Jumlah bisnis (sumber)", "N_Commerci": "Jumlah komersial (sumber)", "BAI": "BAI (belum diaudit)", "CAI": "CAI (belum diaudit)", "BCAI": "BCAI (belum diaudit)"}, false); }
+function style_Buffer_Economic_4_0(feature) {
+    return {
+        ...makeStyle("Buffer_Economic_4", "#F48FB1", "polygon", feature),
+        color: "#C65C83",
+        weight: 1.3,
+        opacity: 0.95,
+        fillColor: "#F48FB1",
+        fillOpacity: 0.40,
+        dashArray: null
+    };
+}
+map.createPane('pane_Buffer_Economic_4');
+        map.getPane('pane_Buffer_Economic_4').style.zIndex = 404;
+        map.getPane('pane_Buffer_Economic_4').style['mix-blend-mode'] = 'normal';
+        var layer_Buffer_Economic_4 = new L.geoJson(readData("json_Buffer_Economic_4"), {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Buffer_Economic_4',
+            layerName: 'layer_Buffer_Economic_4',
+            pane: 'pane_Buffer_Economic_4',
+            onEachFeature: pop_Buffer_Economic_4,
+            style: style_Buffer_Economic_4_0,
+        });
+        bounds_group.addLayer(layer_Buffer_Economic_4);
+        
+function pop_BuildingDensity_5(feature,layer) { attachPopup(feature,layer,"Kepadatan bangunan",{"Name": "Stasiun", "buffer_cla": "Pita jarak", "jml_bldg": "Jumlah bangunan", "Bldg_Dens": "Kepadatan bangunan"}, false); }
+function style_BuildingDensity_5_0(feature) {
+    return {
+        ...makeStyle("BuildingDensity_5", "#FFB74D", "polygon", feature),
+        color: "#E58A1F",
+        weight: 1.3,
+        opacity: 0.95,
+        fillColor: "#FFB74D",
+        fillOpacity: 0.40,
+        dashArray: null
+    };
+}
+map.createPane('pane_BuildingDensity_5');
+        map.getPane('pane_BuildingDensity_5').style.zIndex = 405;
+        map.getPane('pane_BuildingDensity_5').style['mix-blend-mode'] = 'normal';
+        var layer_BuildingDensity_5 = new L.geoJson(readData("json_BuildingDensity_5"), {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_BuildingDensity_5',
+            layerName: 'layer_BuildingDensity_5',
+            pane: 'pane_BuildingDensity_5',
+            onEachFeature: pop_BuildingDensity_5,
+            style: style_BuildingDensity_5_0,
+        });
+        bounds_group.addLayer(layer_BuildingDensity_5);
+        
+function pop_Entropy_6(feature,layer) { attachPopup(feature,layer,"Keragaman guna lahan",{"Name": "Stasiun", "buffer_cla": "Pita jarak", "D_KEGIATAN": "Penggunaan lahan", "Entropy_H": "Entropi guna lahan", "Prop_Pi": "Proporsi penggunaan lahan", "Ent_Part":"Komponen entropi", "Luas_PL":"Luas guna lahan (sumber)"}, false); }
+function style_Entropy_6_0(feature) { return makeStyle("Entropy_6", "#e4c66f", "polygon", feature); }
+map.createPane('pane_Entropy_6');
+        map.getPane('pane_Entropy_6').style.zIndex = 406;
+        map.getPane('pane_Entropy_6').style['mix-blend-mode'] = 'normal';
+        var layer_Entropy_6 = new L.geoJson(readData("json_Entropy_6"), {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Entropy_6',
+            layerName: 'layer_Entropy_6',
+            pane: 'pane_Entropy_6',
+            onEachFeature: pop_Entropy_6,
+            style: style_Entropy_6_0,
+        });
+        bounds_group.addLayer(layer_Entropy_6);
+        
+function pop_Place_Analysis_7(feature,layer) { attachPopup(feature,layer,"Place Analysis",{"Name": "Stasiun", "buffer_cla": "Pita jarak", "Place_Anal": "Skor Place (sumber)", "Entropy_H_": "Entropi", "pop_den_su": "Kepadatan penduduk (sumber)", "N_Support":"Jumlah fasilitas pendukung", "Den_Fasili":"Kepadatan fasilitas", "N_UMKM":"UMKM terdata", "Den_UMKM":"Kepadatan UMKM (sumber)"}, false); }
+function style_Place_Analysis_7_0(feature) { return makeStyle("Place_Analysis_7", "#d1b24f", "polygon", feature); }
+map.createPane('pane_Place_Analysis_7');
+        map.getPane('pane_Place_Analysis_7').style.zIndex = 407;
+        map.getPane('pane_Place_Analysis_7').style['mix-blend-mode'] = 'normal';
+        var layer_Place_Analysis_7 = new L.geoJson(readData("json_Place_Analysis_7"), {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Place_Analysis_7',
+            layerName: 'layer_Place_Analysis_7',
+            pane: 'pane_Place_Analysis_7',
+            onEachFeature: pop_Place_Analysis_7,
+            style: style_Place_Analysis_7_0,
+        });
+        bounds_group.addLayer(layer_Place_Analysis_7);
+        
+function pop_Node_Analysis_8(feature,layer) { attachPopup(feature,layer,"Node Analysis",{"Name": "Stasiun", "jenis_moda": "Moda", "Node_Analy": "Skor Node (sumber)", "N_Moda": "Jumlah moda", "Ped_Den": "Kepadatan jalur pedestrian", "Dist_Arter":"Jarak ke jalan arteri (sumber)", "Ped_Total_":"Panjang pedestrian (sumber)"}, true); }
+function style_Node_Analysis_8_0(feature) { return makeStyle("Node_Analysis_8", "#ffda42", "point", feature); }
+map.createPane('pane_Node_Analysis_8');
+        map.getPane('pane_Node_Analysis_8').style.zIndex = 408;
+        map.getPane('pane_Node_Analysis_8').style['mix-blend-mode'] = 'normal';
+        var layer_Node_Analysis_8 = new L.geoJson(readData("json_Node_Analysis_8"), {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Node_Analysis_8',
+            layerName: 'layer_Node_Analysis_8',
+            pane: 'pane_Node_Analysis_8',
+            onEachFeature: pop_Node_Analysis_8,
+            pointToLayer: function (feature, latlng) {
+                var context = {
+                    feature: feature,
+                    variables: {}
+                };
+                return L.circleMarker(latlng, style_Node_Analysis_8_0(feature));
+            },
+        });
+        bounds_group.addLayer(layer_Node_Analysis_8);
+        
+function pop_Rel_9(feature,layer) { attachPopup(feature,layer,"Jalur kereta",{"NAMOBJ": "Nama rel", "JMLREL": "Jumlah rel", "KLSREL": "Kelas rel"}, false); }
+function style_Rel_9_0(feature) { return makeStyle("Rel_9", "#272727", "line", feature); }
+map.createPane('pane_Rel_9');
+        map.getPane('pane_Rel_9').style.zIndex = 409;
+        map.getPane('pane_Rel_9').style['mix-blend-mode'] = 'normal';
+        var layer_Rel_9 = new L.geoJson(readData("json_Rel_9"), {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Rel_9',
+            layerName: 'layer_Rel_9',
+            pane: 'pane_Rel_9',
+            onEachFeature: pop_Rel_9,
+            style: style_Rel_9_0,
+        });
+        bounds_group.addLayer(layer_Rel_9);
+        map.addLayer(layer_Rel_9);
+function pop_Road_Density_10(feature,layer) { attachPopup(feature,layer,"Jaringan jalan / kepadatan",{"name": "Nama jalan", "highway": "Jenis jalan", "Road_Dens": "Kepadatan jalan (satuan sumber)", "Panjang_J":"Panjang jaringan (sumber)", "Name_3":"Stasiun terkait", "surface":"Permukaan jalan"}, false); }
+  function style_Road_Density_10_0(feature) {
+    return {
+        ...makeStyle("Road_Density_10", "#29B6D1", "line", feature),
+        color: "#29B6D1",
+        weight: 3,
+        opacity: 0.95,
+        fill: false
+    };
+}
+map.createPane('pane_Road_Density_10');
+        map.getPane('pane_Road_Density_10').style.zIndex = 410;
+        map.getPane('pane_Road_Density_10').style['mix-blend-mode'] = 'normal';
+        var layer_Road_Density_10 = new L.geoJson(readData("json_Road_Density_10"), {
+            attribution: '© OpenStreetMap contributors',
+            interactive: true,
+            dataVar: 'json_Road_Density_10',
+            layerName: 'layer_Road_Density_10',
+            pane: 'pane_Road_Density_10',
+            onEachFeature: pop_Road_Density_10,
+            style: style_Road_Density_10_0,
+        });
+        bounds_group.addLayer(layer_Road_Density_10);
+        
+function pop_Stasiun_11(feature,layer) { attachPopup(feature,layer,"Stasiun",{"Name": "Nama stasiun"}, true); }
+function style_Stasiun_11_0(feature) { return makeStyle("Stasiun_11", "#ffd333", "point", feature); }
+map.createPane('pane_Stasiun_11');
+        map.getPane('pane_Stasiun_11').style.zIndex = 411;
+        map.getPane('pane_Stasiun_11').style['mix-blend-mode'] = 'normal';
+        var layer_Stasiun_11 = new L.geoJson(readData("json_Stasiun_11"), {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_Stasiun_11',
+            layerName: 'layer_Stasiun_11',
+            pane: 'pane_Stasiun_11',
+            onEachFeature: pop_Stasiun_11,
+            pointToLayer: function (feature, latlng) {
+                var context = {
+                    feature: feature,
+                    variables: {}
+                };
+                return L.circleMarker(latlng, style_Stasiun_11_0(feature));
+            },
+        });
+        bounds_group.addLayer(layer_Stasiun_11);
+        map.addLayer(layer_Stasiun_11);
+// Preserve names of original export layers for dashboard tools.
+window.layer_Stasiun_11=layer_Stasiun_11;
+layerRegistry=[{label:"Batas kelurahan",layer:layer_Kelurahan_Jakpus_1,color:"#b7b7b7",type:"polygon"},
+{label:"Kepadatan persimpangan",layer:layer_Intersection_Density_2,color:"#B39DDB",type:"polygon"},
+{label:"UMKM per zona",layer:layer_Buffer_Eco_3,color:"#f6ce36",type:"polygon"},
+{label:"Aglomerasi bisnis (pendukung)",layer:layer_Buffer_Economic_4,color:"#F48FB1",type:"polygon"},
+{label:"Kepadatan bangunan",layer:layer_BuildingDensity_5,color:"#FFB74D",type:"polygon"},
+{label:"Keragaman guna lahan",layer:layer_Entropy_6,color:"#e4c66f",type:"polygon"},
+{label:"Place Analysis",layer:layer_Place_Analysis_7,color:"#d1b24f",type:"polygon"},
+{label:"Node Analysis",layer:layer_Node_Analysis_8,color:"#ffda42",type:"point"},
+{label:"Jalur kereta",layer:layer_Rel_9,color:"#272727",type:"line"},
+{label:"Jaringan jalan / kepadatan",layer:layer_Road_Density_10,color:"#29B6D1",type:"line"},
+{label:"Stasiun",layer:layer_Stasiun_11,color:"#ffd333",type:"point"}];const overlays={};layerRegistry.slice().reverse().forEach(o=>{overlays['<span class="swatch '+o.type+'" style="background:'+o.color+'"></span>'+o.label]=o.layer;});
+const baseLayers={};const baseLabels={};const addBase=(id,label,url,options={})=>{baseLabels[id]=label;baseLayers[id]=L.tileLayer(url,{maxZoom:20,maxNativeZoom:19,...options});};
+baseLayers.esri=imagery;baseLabels.esri='Satelit · Esri World Imagery';
+addBase('topo','OpenTopoMap','https://tile.opentopomap.org/{z}/{x}/{y}.png',{maxNativeZoom:17,attribution:'Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, SRTM | Map style © <a href="https://opentopomap.org/">OpenTopoMap</a> (CC-BY-SA)'});
+addBase('streets','Peta jalan · Esri','https://services.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxNativeZoom:19,attribution:'Tiles © Esri — HERE, Garmin, USGS, and GIS User Community'});
+addBase('esritopo','Topografi · Esri','https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{maxNativeZoom:19,attribution:'Tiles © Esri — HERE, Garmin, USGS, and GIS User Community'});
+// Supplied Google URLs are undocumented XYZ, not the official Map Tiles API.
+// Do not enable on the public site unless you have explicit permission and comply with provider terms.
+const googleExamples={gs:['Google Satellite','https://mt0.google.com/vt/lyrs=s&hl=en&x={x}&y={y}&z={z}'],gm:['Google Roads','https://mt1.google.com/vt/lyrs=m&x={x}&y={y}&z={z}'],gy:['Google Hybrid','https://mt1.google.com/vt/lyrs=y&x={x}&y={y}&z={z}'],gt:['Google Terrain','https://mt0.google.com/vt/lyrs=t&hl=en&x={x}&y={y}&z={z}']};
+const ENABLE_UNDOCUMENTED_GOOGLE=false; // Only change if provider has authorized this exact use.
+if(ENABLE_UNDOCUMENTED_GOOGLE)for(const [id,[label,url]] of Object.entries(googleExamples))addBase(id,label,url,{attribution:'Google Maps · penggunaan sesuai izin penyedia',maxNativeZoom:19});
+const blank=L.layerGroup();baseLayers.blank=blank;baseLabels.blank='Tanpa basemap (layer vektor saja)';
+const controlBases=Object.fromEntries(Object.entries(baseLayers).map(([k,v])=>[baseLabels[k],v]));
+// v4 uses custom accessible layer and basemap panels; native map controls retained for measurement and scale.
+let currentBase=null,errors=0,success=0,changingBase=false;const attempted=new Set();const baseChoice=$('baseChoice');baseChoice.replaceChildren(...Object.keys(baseLayers).map(k=>new Option(baseLabels[k],k)));for(const [id,[label]] of Object.entries(googleExamples)){if(!baseLayers[id]){const op=new Option(label+' · perlu API/izin resmi',id);op.disabled=true;baseChoice.add(op);}}const bingOption=new Option('Bing Aerial · perlu URL resmi/izin','bing');bingOption.disabled=true;baseChoice.add(bingOption);
+function statusTile(id,message){$('tileInfo').textContent=(baseLabels[id]||'Basemap')+': '+message;}
+function applyBase(id,manual=true){if(!baseLayers[id])return;if(manual)attempted.clear();attempted.add(id);for(const l of Object.values(baseLayers))if(l!==baseLayers[id]&&map.hasLayer(l))map.removeLayer(l);currentBase=id;errors=0;success=0;baseChoice.value=id;document.querySelectorAll('.base-card').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.base===id)));statusTile(id,id==='blank'?'Mode vektor tanpa layanan eksternal.':'Memuat tile daring…');if(!map.hasLayer(baseLayers[id])){changingBase=true;try{map.addLayer(baseLayers[id]);}finally{changingBase=false;}}}
+for(const [id,l] of Object.entries(baseLayers)){if(id==='blank')continue;l.on('tileload',()=>{if(currentBase!==id)return;success++;statusTile(id,'Tile berhasil dimuat.');});l.on('tileerror',()=>{if(currentBase!==id)return;errors++;if(errors>=3&&success===0){const next=['esri','streets','esritopo','topo','blank'].find(x=>!attempted.has(x));if(next){applyBase(next,false);statusTile(next,'Layanan '+baseLabels[id]+' gagal; mencoba alternatif.');}}else statusTile(id,'Sebagian tile gagal. Pilih basemap lain jika perlu.');});}
+map.on('baselayerchange',e=>{if(changingBase)return;const id=Object.keys(baseLayers).find(k=>baseLayers[k]===e.layer);if(id)applyBase(id);});baseChoice.onchange=()=>applyBase(baseChoice.value);applyBase('esri');
+const inspect=$('inspectLayer');inspect.replaceChildren(...layerRegistry.map((x,i)=>new Option(x.label,String(i))));inspect.value='2';
+function promote(o){if(!o)return;layerRegistry.forEach((x,i)=>{const pane=x.layer.options.pane;if(pane&&map.getPane(pane))map.getPane(pane).style.zIndex=401+i;});const pane=o.layer.options.pane;if(pane&&map.getPane(pane))map.getPane(pane).style.zIndex=416;}
+function activate(o){if(!o)return;const theme=layerRegistry.filter(x=>x.type==='polygon'&&x.label!=='Batas kelurahan');if(theme.includes(o)){theme.forEach(x=>{if(x!==o&&map.hasLayer(x.layer))map.removeLayer(x.layer);});}if(!map.hasLayer(o.layer))map.addLayer(o.layer);promote(o);$('featureDetail').className='empty detailpanel';$('featureDetail').textContent=o.label+' aktif. Klik objek yang terlihat pada peta untuk membaca atribut.';}
+$('activateLayer').onclick=()=>activate(layerRegistry[Number(inspect.value)]);inspect.onchange=()=>activate(layerRegistry[Number(inspect.value)]);map.on('overlayadd',e=>{const i=layerRegistry.findIndex(x=>x.layer===e.layer);if(i>=0){inspect.value=String(i);activate(layerRegistry[i]);}});
+
+// v4 map panel UI: separate basemap and layer legend; checkbox state mirrors Leaflet.
+const groups=[['Data dasar',['Stasiun','Jalur kereta','Batas kelurahan']],['Ekonomi lokal',['UMKM per zona','Aglomerasi bisnis (pendukung)']],['Karakteristik kawasan',['Kepadatan persimpangan','Kepadatan bangunan','Keragaman guna lahan','Place Analysis','Node Analysis','Jaringan jalan / kepadatan']]];
+const checks=new Map(); const list=$('layerList');
+function syncLayerChecks(){for(const [obj,input] of checks)input.checked=map.hasLayer(obj.layer);}
+for(const [group,labels] of groups){const heading=document.createElement('div');heading.className='layer-group-title';heading.textContent=group;list.append(heading);for(const name of labels){const obj=layerRegistry.find(x=>x.label===name);if(!obj)continue;const idx=layerRegistry.indexOf(obj);const label=document.createElement('label');label.className='layer-item';const input=document.createElement('input');input.type='checkbox';input.setAttribute('aria-label','Tampilkan '+obj.label);const sw=document.createElement('span');sw.className='swatch '+obj.type;sw.style.background=obj.color;sw.setAttribute('aria-hidden','true');const txt=document.createElement('span');const b=document.createElement('b');b.textContent=obj.label;const small=document.createElement('small');small.textContent=explain[obj.label]||'Layer hasil olah QGIS.';txt.append(b,small);label.append(input,sw,txt);list.append(label);checks.set(obj,input);input.onchange=()=>{if(input.checked){inspect.value=String(idx);activate(obj);}else if(map.hasLayer(obj.layer))map.removeLayer(obj.layer);syncLayerChecks();};}}
+map.on('layeradd layerremove',syncLayerChecks);syncLayerChecks();
+const art=(id)=>{const sat=id==='esri',topo=id==='topo'||id==='esritopo',blank=id==='blank',gray=false;const bg=blank?'#ecece8':sat?'#394d36':topo?'#e6e2c9':gray?'#e9e9e7':'#e9e3ca';const lines=sat?'#a0a78c':gray?'#fff':'#fffdf1';return '<svg viewBox="0 0 160 75" preserveAspectRatio="none" aria-hidden="true"><rect width="160" height="75" fill="'+bg+'"/>'+(blank?'<path d="M20 55 140 18" stroke="#aaa" stroke-dasharray="4 3"/>':(sat?'<path d="M0 6 50 0 73 30 35 70 0 44zM99 0 160 7 160 75 101 68 81 35z" fill="#233b29"/><path d="M55 0 70 28 119 49 160 42" stroke="#b1a58c" stroke-width="3" fill="none"/>':topo?'<path d="M-10 60Q60-20 170 55M-10 70Q60-10 170 65M-10 48Q60-30 170 43M-10 37Q60-40 170 32" stroke="#bcb59a" fill="none"/>':'<path d="M0 18H160M0 58H160M32 0V75M80 0V75M130 0V75M0 75 160 0" stroke="'+lines+'" stroke-width="4" fill="none"/><path d="M0 39Q80 14 160 46" stroke="'+(gray?'#c3c5c5':'#d7b966')+'" stroke-width="3" fill="none"/>'))+'</svg>';};
+const order=['esri','streets','esritopo','topo','blank'];for(const id of order){if(!baseLayers[id])continue;const btn=document.createElement('button');btn.type='button';btn.className='base-card';btn.dataset.base=id;btn.setAttribute('aria-pressed',String(currentBase===id));btn.innerHTML='<span class="base-art"><span class="radio-dot"></span>'+art(id)+'</span><span class="base-name">'+esc(baseLabels[id])+'</span>';btn.onclick=()=>applyBase(id);$('baseGrid').append(btn);}
+function showPanel(id){for(const k of ['base','layers']){const open=k===id; $('panel-'+k).hidden=!open;$('tool-'+k).setAttribute('aria-pressed',String(open));}}
+for(const k of ['base','layers'])$('tool-'+k).onclick=()=>showPanel($('panel-'+k).hidden?k:null);
+for(const b of document.querySelectorAll('[data-close]'))b.onclick=()=>{showPanel(null);$('tool-'+b.dataset.close).focus();};
+for(const k of ['base','layers']){const p=$('panel-'+k);L.DomEvent.disableClickPropagation(p);L.DomEvent.disableScrollPropagation(p);p.addEventListener('keydown',e=>{if(e.key==='Escape'){showPanel(null);$('tool-'+k).focus();}});}
+L.DomEvent.disableClickPropagation(document.querySelector('.map-toolbar'));
+$('tool-plus').onclick=()=>map.zoomIn();$('tool-minus').onclick=()=>map.zoomOut();$('tool-home').onclick=fitStudy;$('tool-locate').onclick=()=>$('locate').click();$('tool-measure').disabled=!L.Control.Measure;$('tool-measure').onclick=()=>{showPanel(null);const m=document.querySelector('.leaflet-control-measure-toggle');if(m)m.click();};
+showPanel(window.matchMedia('(min-width: 850px)').matches?'layers':null);
+
+$('locate').onclick=()=>{if(!navigator.geolocation){$('tileInfo').textContent='Geolokasi tidak didukung peramban.';return;}map.locate({setView:true,maxZoom:15,enableHighAccuracy:false});};let userLocation=null;map.on('locationfound',e=>{if(userLocation)map.removeLayer(userLocation);userLocation=L.circleMarker(e.latlng,{radius:7,color:'#111',fillColor:'#f9cf32',fillOpacity:1}).addTo(map).bindPopup('Lokasi perangkat (perkiraan)').openPopup();});map.on('locationerror',e=>{$('tileInfo').textContent='Lokasi tidak tersedia: '+e.message;});
+fitStudy();$('homeMap').onclick=fitStudy;window.addEventListener('resize',()=>map.invalidateSize());if(window.ResizeObserver)new ResizeObserver(()=>map.invalidateSize()).observe($('map'));document.querySelectorAll('a[href="#dashboard"]').forEach(a=>a.addEventListener('click',()=>setTimeout(()=>map.invalidateSize(),250)));}
+window.rsOpenMap=function(){if(map){map.invalidateSize();if(window.rsUpdateScale)window.rsUpdateScale();return;}try{initMap();const loaded=["Kelurahan_Jakpus_1", "Intersection_Density_2", "Buffer_Eco_3", "Buffer_Economic_4", "BuildingDensity_5", "Entropy_6", "Place_Analysis_7", "Node_Analysis_8", "Rel_9", "Road_Density_10", "Stasiun_11"].filter(k=>readData('json_'+k).features.length>0);$('status').textContent=loaded.length+' dari '+11+' layer ekspor berisi fitur. '+names.length+' nama stasiun tersedia; '+econ.length+' baris ekonomi, '+places.length+' baris Place. '+(L.Control.Measure?'Alat ukur aktif.':'Alat ukur belum tersedia; periksa js/leaflet-measure.js.');if(loaded.length<11)$('status').textContent+=' Periksa file data yang belum dimuat atau kosong.';}catch(e){console.error(e);map=null;$('status').textContent='Peta belum dapat dijalankan: '+e.message;$('mapError').hidden=false;$('mapError').textContent='Letakkan index.html di root folder ekspor qgis2web bersama css/, js/ dan data/. '+e.message;}
+const initial=names.find(n=>ringOptions(n).some(r=>{const d=ringData(n,r);return d.u!==null&&d.place!==null;}))||names.find(n=>ringOptions(n).some(r=>{const d=ringData(n,r);return d.u!==null||d.place!==null;}))||names[0];if(initial){chooseStation(initial);if(map)focusMap();}else updateDashboard();
+};
+</script><script>(()=>{'use strict';const $=id=>document.getElementById(id);const glossary=[
+{terms:/\bnode\b|simpul|moda/,text:'Node adalah dimensi simpul transportasi: karakteristik stasiun dan konektivitasnya, misalnya moda dan akses jalan. Skor Node_Analy berasal dari pengolahan sumber; bukan jumlah penumpang. Bandingkan hanya bila skala dan metode sepadan.'},
+{terms:/\bplace\b|fungsi kawasan|lingkungan terbangun/,text:'Place adalah dimensi karakteristik kawasan di sekitar stasiun, misalnya intensitas bangunan, keragaman fungsi lahan dan jaringan jalan. Place_Anal adalah skor sumber; bobot dan formula perlu diaudit sebelum menyimpulkan tipologi.'},
+{terms:/\blq\b|location quotient|spesialisasi/,text:'Location Quotient (LQ) membandingkan proporsi kategori usaha pada zona dengan proporsi kategori yang sama di wilayah referensi. Rumus: (Uᵢ/Tᵢ) ÷ (Uᴿ/Tᴿ). LQ > 1 berarti proporsi relatif lebih besar; = 1 setara; < 1 lebih kecil. Total usaha harus berasal dari populasi yang konsisten. BCAI bukan penyebut. LQ bukan ukuran eksklusi ekonomi.'},
+{terms:/umkm|kepadatan usaha|den_umkm|n_umkm/,text:'UMKM terdata (N_UMKM) adalah jumlah unit yang tercatat. Kepadatan = jumlah UMKM terdata ÷ luas efektif zona dalam km². Contoh ilustrasi: 20 usaha pada 0,1 km² = 200 unit/km². Nilai tinggi menunjukkan konsentrasi terdata, bukan omzet atau kesejahteraan. Nol dapat berupa nilai asli atau imputasi NULL; tanda — berarti tidak dapat digunakan.'},
+{terms:/buffer|radius|pita jarak|ring|800\s*m/,text:'Buffer adalah zona berdasarkan jarak lurus dari stasiun. RuangSimpul memakai pita 0–100, 100–200, 200–400, 400–600 dan 600–800 meter. Ini bukan jarak perjalanan aktual melalui trotoar. Ring antarsimpul dapat tumpang tindih, sehingga jumlah usaha antarstasiun tidak boleh dijumlahkan sebagai total unik.'},
+{terms:/entrop|guna lahan|land.use/,text:'Entropi guna lahan (Entropy_H) menggambarkan keragaman kategori penggunaan lahan. Umumnya nilai lebih besar berarti komposisi lebih beragam jika kategori, skala dan metode sama. Entropi tidak menunjukkan kualitas setiap penggunaan lahan.'},
+{terms:/road|jalan|intersection|persimpangan|konektivitas/,text:'Road Density adalah panjang jaringan jalan per satuan luas menurut satuan sumber. Intersection Density adalah kepadatan simpang. Keduanya membantu membaca struktur jaringan, tetapi tidak langsung mengukur kualitas trotoar, keselamatan, atau waktu tempuh.'},
+{terms:/bangunan|building|\bbcr\b/,text:'Building Density menggambarkan intensitas jumlah bangunan per satuan luas sesuai definisi sumber. BCR adalah perbandingan luas tapak bangunan terhadap luas zona, bukan hal yang sama. BCR tidak menjadi indikator baru karena file sumbernya tidak tersedia.'},
+{terms:/\btod\b|transit.oriented/,text:'Transit-Oriented Development (TOD) adalah pendekatan perencanaan yang menghubungkan transportasi massal dengan fungsi kawasan. Node–Place Model membantu membandingkan dimensi transportasi dan tempat (Bertolini, 1999). Data ini bersifat deskriptif, bukan bukti sebab akibat.'},
+{terms:/\bna\b|kosong|hilang|nol|tidak tersedia/,text:'Tanda — berarti nilai tidak tersedia, tidak cocok, atau tidak valid. Atribut numerik NULL yang eksplisit diimputasi menjadi 0; nol tidak otomatis berarti tidak ada usaha di lapangan. Periksa data dan periode cakupan.'},
+{terms:/peta|popup|legenda|basemap|ukur|layer|skala/,text:'Cara membaca peta: pilih stasiun dan ring, kemudian pilih layer inspeksi. Klik objek untuk membuka popup atribut. Legenda menjelaskan simbol; alat ukur membaca jarak dan luas; skala menunjukkan ukuran di peta. Jika basemap gagal dimuat, pilih layanan lain atau Tanpa Basemap.'},
+{terms:/aglomerasi|\bbai\b|\bcai\b|\bbcai\b|bisnis|komersial/,text:'Aglomerasi adalah konsentrasi kegiatan ekonomi. BAI, CAI, BCAI adalah indeks olahan sumber untuk bisnis, komersial, dan gabungannya; gunakan hanya setelah formula serta data asal diverifikasi. Indeks tersebut bukan jumlah total seluruh usaha.'}
+];
+function context(){return {stasiun:$('station')?.value||'Belum dipilih',zona:$('ring')?.value||'Belum dipilih',node:$('nodeK')?.textContent||'—',place:$('placeK')?.textContent||'—',umkm:$('umkmK')?.textContent||'—',kepadatan:$('densityK')?.textContent||'—',keteranganKepadatan:$('densityK')?.nextElementSibling?.textContent||'',luasDanCatatan:$('metrics')?.innerText?.slice(0,500)||'',arahan:$('insight')?.dataset.recommendation||$('insight')?.textContent||''};}
+function zoneText(c){return c.stasiun+' · '+c.zona+'\nNode: '+c.node+'; Place: '+c.place+'; UMKM terdata: '+c.umkm+'; kepadatan: '+c.kepadatan+' ('+c.keteranganKepadatan+'). '+(c.luasDanCatatan?'\n'+c.luasDanCatatan:'')+'\nAngka mengikuti tampilan sumber. Nol bisa merupakan imputasi NULL; tanda — tidak dihitung. Bandingkan hanya pada unit dan metode yang sama.';}
+function localAnswer(q,c){const t=q.toLowerCase();if(/rekomendasi|arahan|prioritas|intervensi|apa yang (harus|perlu) dilakukan/.test(t))return c.arahan||'Pilih stasiun dan pita jarak untuk memperoleh arahan.';if(/zona (yang|ini|terpilih)|data (zona|saat ini)|stasiun (ini|terpilih)|jelaskan (data|hasil)/.test(t))return zoneText(c);const matches=glossary.filter(g=>g.terms.test(t));if(matches.length)return matches.slice(0,3).map(g=>g.text).join('\n\n');if(/halo|hai|selamat/.test(t))return 'Halo! Saya bisa menjelaskan Node, Place, UMKM, LQ, buffer, entropi, jalan, bangunan, TOD, nilai kosong, dan cara membaca peta. Silakan pilih contoh pertanyaan.';return 'Kamus lokal belum memiliki jawaban khusus untuk pertanyaan ini. Coba tanyakan Node, Place, kepadatan UMKM, buffer, LQ, entropi, atau cara membaca peta. Untuk pertanyaan bebas, gunakan Gemini pada pengaturan asisten.';}
+// Isi URL proxy milik Anda di sini setelah di-deploy; jangan isi API key.
+const PUBLIC_GEMINI_PROXY='';
+const modes={local:'Kamus lokal',gemini:'Gemini · demo pribadi',proxy:'Gemini · proxy server'};let history=[],busy=false,modelCache=null;function modeChange(){const m=$('aiMode').value;$('aiModeLabel').textContent=modes[m];$('aiKeySettings').hidden=m!=='gemini';$('aiProxySettings').hidden=m!=='proxy';$('aiConsentRow').hidden=m==='local';$('aiConsent').checked=false;if(m!=='gemini')$('geminiKey').value='';modelCache=null;$('aiStatus').textContent=m==='local'?'Mode lokal · tidak mengirim data ke luar.':'Mode AI dipilih · lengkapi konfigurasi dan persetujuan.';}$('aiMode').onchange=modeChange;$('geminiKey').oninput=()=>{modelCache=null;};if(PUBLIC_GEMINI_PROXY){$('aiProxy').value=PUBLIC_GEMINI_PROXY;$('aiMode').value='proxy';}modeChange();
+function addChat(role,text,label){const e=document.createElement('div');e.className='chat '+role;const b=document.createElement('b');b.textContent=label||(role==='user'?'Anda':'Asisten RuangSimpul');const p=document.createElement('p');p.textContent=text;e.append(b,p);$('aiMessages').append(e);$('aiMessages').scrollTop=$('aiMessages').scrollHeight;}
+const instructions='Anda adalah Asisten RuangSimpul, edukator WebGIS dalam bahasa Indonesia yang mudah dipahami. Jawab singkat (maksimum 3 paragraf), jelaskan istilah dan cara membaca data. Gunakan konteks agregat yang diberikan sebagai satu-satunya angka aktual; jangan mengarang angka, sumber, peringkat, data survei, atau klaim sebab-akibat. Atribut numerik NULL eksplisit diimputasi menjadi nol; tanda — berarti nilai tidak tersedia atau tidak dapat dihitung. Jangan tafsirkan nol imputasi sebagai hasil observasi. Node dan Place adalah skor sumber; formula dan skala perlu audit. Kepadatan UMKM = N_UMKM/luas km². LQ hanya jika penyebut konsisten; bukan ukuran eksklusi. Buffer adalah jarak lurus. Jangan meminta data pribadi. Jika konteks tidak cukup, katakan tidak diketahui. Referensi konsep: Bertolini (1999), DOI 10.1080/02697459915724; Kopczewska dkk. (2024), DOI 10.1038/s41598-024-73341-8. Jangan menyebut telah menghitung analisis spasial baru.';
+async function request(url,opts){const ac=new AbortController();const id=setTimeout(()=>ac.abort(),25000);try{const r=await fetch(url,{...opts,signal:ac.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.json();}finally{clearTimeout(id);}}
+async function getModel(key){if(modelCache)return modelCache;const d=await request('https://generativelanguage.googleapis.com/v1beta/models?pageSize=100',{headers:{'x-goog-api-key':key}});const ms=(d.models||[]).filter(m=>/^models\/gemini-[\d.]+-flash(?:-lite)?(?:-\d+)?$/.test(m.name||'')&&(m.supportedGenerationMethods||[]).includes('generateContent'));const score=m=>{const v=m.name.match(/gemini-([\d.]+)/);return parseFloat(v?.[1]||0)+(m.name.includes('-lite')?-.01:0);};ms.sort((a,b)=>score(b)-score(a));if(!ms.length)throw Error('Tidak ada model Gemini Flash teks yang tersedia');modelCache=ms[0].name;return modelCache;}
+async function onlineAnswer(m,q,c){if(!$('aiConsent').checked)throw Error('Persetujuan pengiriman data belum diberikan');const prompt='Konteks agregat zona terpilih:\n'+JSON.stringify(c)+'\nPercakapan ringkas sebelumnya:\n'+JSON.stringify(history.slice(-4))+'\nPertanyaan pengguna: '+q;if(m==='gemini'){const key=$('geminiKey').value.trim();if(!key)throw Error('API key belum diisi');const model=await getModel(key);const d=await request('https://generativelanguage.googleapis.com/v1beta/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({systemInstruction:{parts:[{text:instructions}]},contents:[{role:'user',parts:[{text:prompt}]}],generationConfig:{temperature:0.25,maxOutputTokens:1200}})});const answer=(d.candidates?.[0]?.content?.parts||[]).filter(p=>!p.thought&&typeof p.text==='string').map(p=>p.text).join('\n');if(!answer.trim())throw Error('Gemini tidak mengembalikan teks');return answer;}const u=new URL($('aiProxy').value);if(u.protocol!=='https:')throw Error('Proxy harus menggunakan HTTPS');const d=await request(u.href,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q,context:c,history:history.slice(-4)})});if(typeof d.text!=='string'||!d.text.trim())throw Error('Respons proxy tidak valid');return d.text;}
+async function send(q){q=q.trim().slice(0,1000);if(!q||busy)return;busy=true;$('aiSend').disabled=true;addChat('user',q);$('aiQuestion').value='';const m=$('aiMode').value,c=context();let answer,label;try{if(m==='local'){answer=localAnswer(q,c);label='Asisten · kamus lokal';$('aiStatus').textContent='Dijawab secara lokal.';}else{$('aiStatus').textContent='Meminta jawaban Gemini…';answer=await onlineAnswer(m,q,c);label='Asisten · Gemini';$('aiStatus').textContent='Jawaban diterima. Periksa kembali interpretasinya.';}}catch(e){answer=localAnswer(q,c);label='Asisten · kamus lokal (fallback)';$('aiStatus').textContent='Gemini belum berhasil: '+(e.name==='AbortError'?'waktu permintaan habis':String(e.message).slice(0,120))+'. Jawaban lokal ditampilkan.';}finally{busy=false;$('aiSend').disabled=false;}addChat('assistant',answer,label);history.push({question:q,answer:answer.slice(0,1500)});history=history.slice(-6);}
+$('aiForm').addEventListener('submit',e=>{e.preventDefault();send($('aiQuestion').value);});document.querySelectorAll('.ai-chip').forEach(b=>b.onclick=()=>send(b.dataset.question));$('aiClear').onclick=()=>{if(busy)return;history=[];$('aiMessages').replaceChildren();addChat('assistant','Percakapan dihapus. Silakan ajukan pertanyaan baru.','Asisten RuangSimpul');};
+})();
+</script><script>(()=>{const home=document.getElementById('landingView'),dash=document.getElementById('dashboardView');const targets=new Set(['dashboard','pengetahuan','asisten']);let previous=null;function render(){let id=decodeURIComponent(location.hash.slice(1)||'beranda');let open=targets.has(id)||!!dash.querySelector('[id="'+(CSS.escape(id))+'"]');home.hidden=open;dash.hidden=!open;document.body.classList.toggle('landing-page',!open);document.body.classList.toggle('dashboard-page',open);document.querySelectorAll('.navlinks a').forEach(a=>{if((a.hash==='#dashboard'&&open)||(a.hash==='#beranda'&&!open))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});if(previous!==open){window.scrollTo({top:0,behavior:'instant'});previous=open;}requestAnimationFrame(()=>{if(open&&window.rsOpenMap)window.rsOpenMap();if(id!=='beranda'&&id!=='dashboard'){const target=document.getElementById(id);if(target)target.scrollIntoView({block:'start'});}else window.scrollTo({top:0,behavior:'instant'});});}window.addEventListener('hashchange',render);document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{if(a.hash===location.hash)render();}));render();})();</script>
+<script type="module">
+(() => {
+  const stage = document.getElementById('nodeNetworkStage');
+  const canvas = document.getElementById('nodeNetwork3d');
+  if (!stage || !canvas) return;
+  const showFallback = () => stage.classList.add('is-fallback');
+  const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  (async () => {
+    try {
+      const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js');
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'low-power' });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.6));
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.setSize(stage.clientWidth, stage.clientHeight, false);
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.15;
+
+      const scene = new THREE.Scene();
+      scene.fog = new THREE.Fog(0x1b1b19, 12, 24);
+      const aspect = Math.max(1, stage.clientWidth) / Math.max(1, stage.clientHeight);
+      const view = 5.8;
+      const camera = new THREE.OrthographicCamera(-view * aspect, view * aspect, view, -view, 0.1, 60);
+      camera.position.set(8.8, 9.6, 11.5);
+      camera.lookAt(0, 0.35, 0);
+
+      const world = new THREE.Group();
+      scene.add(world);
+      scene.add(new THREE.HemisphereLight(0xe8e8e3, 0x24241f, 2.0));
+      const keyLight = new THREE.DirectionalLight(0xffe4a0, 3.1);
+      keyLight.position.set(-4, 9, 6);
+      keyLight.castShadow = true;
+      keyLight.shadow.mapSize.set(768, 768);
+      keyLight.shadow.camera.near = 0.5;
+      keyLight.shadow.camera.far = 24;
+      keyLight.shadow.camera.left = -7;
+      keyLight.shadow.camera.right = 7;
+      keyLight.shadow.camera.top = 7;
+      keyLight.shadow.camera.bottom = -7;
+      scene.add(keyLight);
+      const fillLight = new THREE.DirectionalLight(0xb5c6c5, 1.35);
+      fillLight.position.set(7, 5, -5);
+      scene.add(fillLight);
+      const stationGlow = new THREE.PointLight(0xffc928, 20, 8, 2);
+      stationGlow.position.set(-0.25, 2.2, -0.9);
+      scene.add(stationGlow);
+
+      const mat = (color, roughness=0.78, metalness=0.08, extra={}) => new THREE.MeshStandardMaterial({ color, roughness, metalness, ...extra });
+      const groundMat = mat(0x343631);
+      const baseSideMat = mat(0x171918);
+      const roadMat = mat(0x202321, 0.94);
+      const sidewalkMat = mat(0x77776e, 0.92);
+      const concreteMat = mat(0x8c9088, 0.86);
+      const glassMat = mat(0x6c8586, 0.25, 0.35, { emissive: 0x172d30, emissiveIntensity: 0.35 });
+      const goldMat = mat(0xf4c83d, 0.34, 0.35, { emissive: 0x7a5700, emissiveIntensity: 0.34 });
+      const pathMat = new THREE.MeshBasicMaterial({ color: 0xffd44d, transparent: true, opacity: 0.9 });
+      const windowMat = new THREE.MeshStandardMaterial({ color: 0xf6d98a, emissive: 0x9d6f1c, emissiveIntensity: 0.45, roughness: 0.32 });
+
+      function box(parent, w, h, d, material, x, y, z, cast=true, receive=true) {
+        const mesh = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), material);
+        mesh.position.set(x, y, z);
+        mesh.castShadow = cast;
+        mesh.receiveShadow = receive;
+        parent.add(mesh);
+        return mesh;
+      }
+      function cylinder(parent, rTop, rBottom, h, material, x, y, z, segments=12) {
+        const mesh = new THREE.Mesh(new THREE.CylinderGeometry(rTop, rBottom, h, segments), material);
+        mesh.position.set(x, y, z);
+        mesh.castShadow = true;
+        parent.add(mesh);
+        return mesh;
+      }
+      function line(parent, points, material, radius=0.018) {
+        const curve = new THREE.CatmullRomCurve3(points.map(p => new THREE.Vector3(p[0], p[1], p[2])));
+        const mesh = new THREE.Mesh(new THREE.TubeGeometry(curve, 36, radius, 5, false), material);
+        parent.add(mesh);
+        return { curve, mesh };
+      }
+
+      // Raised diorama base and subtle urban block grid.
+      box(world, 9.3, 0.34, 7.25, baseSideMat, 0, -0.19, 0);
+      box(world, 9.18, 0.035, 7.12, groundMat, 0, -0.005, 0);
+      box(world, 9.2, 0.025, 0.035, goldMat, 0, 0.015, -3.53, false, false);
+      box(world, 9.2, 0.025, 0.035, goldMat, 0, 0.015, 3.53, false, false);
+
+      // Main streets: broad avenue and one perpendicular connector.
+      box(world, 9.0, 0.035, 0.82, roadMat, 0, 0.028, 2.08, false, true);
+      box(world, 0.82, 0.035, 6.85, roadMat, 3.22, 0.03, -0.05, false, true);
+      box(world, 9.0, 0.045, 0.12, sidewalkMat, 0, 0.04, 1.57, false, true);
+      box(world, 9.0, 0.045, 0.12, sidewalkMat, 0, 0.04, 2.59, false, true);
+      box(world, 0.12, 0.045, 6.8, sidewalkMat, 2.7, 0.04, -0.05, false, true);
+      box(world, 0.12, 0.045, 6.8, sidewalkMat, 3.74, 0.04, -0.05, false, true);
+      // Dashed lane markings and pedestrian crossing.
+      for (let x=-4.0; x<=4.0; x+=0.62) box(world, 0.28, 0.012, 0.018, mat(0xd8d5c8), x, 0.052, 2.08, false, false);
+      for (let z=-3.0; z<=1.25; z+=0.52) box(world, 0.018, 0.012, 0.22, mat(0xd8d5c8), 3.22, 0.052, z, false, false);
+      for (let i=0;i<6;i++) box(world, 0.12, 0.014, 0.48, mat(0xf0eee5), 2.56, 0.058, 1.76+i*0.12, false, false);
+
+      // Railway corridor, sleepers, rails and raised platform.
+      box(world, 8.65, 0.10, 0.86, mat(0x4b4d49), 0, 0.075, -1.52, false, true);
+      for (let x=-4.05; x<=4.05; x+=0.24) box(world, 0.105, 0.055, 0.68, mat(0x8b887e), x, 0.16, -1.52, false, false);
+      const railMat = mat(0xb6b9b3, 0.28, 0.72);
+      box(world, 8.5, 0.055, 0.045, railMat, 0, 0.205, -1.77, false, false);
+      box(world, 8.5, 0.055, 0.045, railMat, 0, 0.205, -1.27, false, false);
+      // Platform beside the track.
+      box(world, 3.5, 0.19, 0.58, concreteMat, -0.2, 0.20, -0.91);
+      box(world, 3.45, 0.025, 0.48, mat(0xc6c2b3), -0.2, 0.31, -0.91, false, true);
+      box(world, 3.42, 0.025, 0.055, goldMat, -0.2, 0.33, -1.16, false, false);
+
+      // Station concourse: low modern building, glass frontage, canopy and columns.
+      box(world, 2.55, 0.64, 1.18, mat(0x58615e), -0.35, 0.39, -0.02);
+      box(world, 2.42, 0.43, 0.035, glassMat, -0.35, 0.39, 0.585, false, false);
+      box(world, 2.72, 0.12, 1.38, mat(0x252a28, 0.42, 0.28), -0.35, 0.78, -0.02);
+      box(world, 2.82, 0.035, 1.48, goldMat, -0.35, 0.86, -0.02, false, false);
+      for (let x=-1.35; x<=0.65; x+=0.5) {
+        box(world, 0.045, 0.72, 0.045, mat(0xc2c2b8, 0.38, 0.42), x, 0.38, 0.68);
+      }
+      // Station entrance marker and canopy lighting.
+      box(world, 0.78, 0.06, 0.35, goldMat, -0.35, 1.0, 0.85, false, false);
+      const signCanvas = document.createElement('canvas');
+      signCanvas.width = 512; signCanvas.height = 128;
+      const signCtx = signCanvas.getContext('2d');
+      signCtx.fillStyle = '#171918'; signCtx.fillRect(0,0,512,128);
+      signCtx.fillStyle = '#f9cf32'; signCtx.font = 'bold 58px Arial'; signCtx.textAlign = 'center'; signCtx.textBaseline = 'middle';
+      signCtx.fillText('TRANSIT HUB',256,64);
+      const signTexture = new THREE.CanvasTexture(signCanvas);
+      const sign = new THREE.Mesh(new THREE.PlaneGeometry(1.05,0.26), new THREE.MeshBasicMaterial({ map: signTexture, transparent: false }));
+      sign.position.set(-0.35,0.67,0.61);
+      world.add(sign);
+
+      // Contextual buildings: offices, housing and local commercial blocks.
+      const buildingMaterials = [mat(0x66706c), mat(0x737a73), mat(0x555f5d), mat(0x8a887d), mat(0x656c70)];
+      function addBuilding(x,z,w,d,h,idx=0,commercial=false) {
+        const group = new THREE.Group();
+        world.add(group);
+        const bodyMat = buildingMaterials[idx % buildingMaterials.length];
+        box(group,w,h,d,bodyMat,x,h/2+0.045,z);
+        box(group,w+0.08,0.075,d+0.08,mat(0x252a27,0.5,0.2),x,h+0.08,z);
+        // Visible facade windows, arranged as real building elevations.
+        const rows = Math.max(2,Math.floor(h/0.28));
+        const cols = Math.max(2,Math.floor(w/0.23));
+        for(let r=0;r<rows;r++) for(let c=0;c<cols;c++) {
+          const wx=x-w/2+0.13+c*(w-0.26)/Math.max(1,cols-1);
+          const wy=0.17+r*(h-0.28)/Math.max(1,rows-1);
+          box(group,Math.min(0.105,w/cols*0.5),0.085,0.018,windowMat,wx,wy,z+d/2+0.012,false,false);
+        }
+        for(let r=0;r<rows;r++) for(let c=0;c<Math.max(2,Math.floor(d/0.25));c++) {
+          const wz=z-d/2+0.13+c*(d-0.26)/Math.max(1,Math.max(2,Math.floor(d/0.25))-1);
+          const wy=0.17+r*(h-0.28)/Math.max(1,rows-1);
+          box(group,0.018,0.085,0.10,windowMat,x+w/2+0.012,wy,wz,false,false);
+        }
+        if(commercial) {
+          box(group,w*0.82,0.18,d*0.12,goldMat,x,0.19,z+d/2+0.02,false,false);
+        }
+        return group;
+      }
+      addBuilding(-3.18,-2.55,1.05,0.94,1.65,0,false);
+      addBuilding(2.18,-2.62,1.15,0.92,1.32,1,false);
+      addBuilding(-3.25,0.45,1.05,1.12,0.88,2,true);
+      addBuilding(-1.75,2.98,1.22,0.82,1.08,3,true);
+      addBuilding(0.18,2.98,1.32,0.82,0.78,4,true);
+      addBuilding(2.18,0.35,1.08,1.12,1.55,0,false);
+
+      // Small green courtyards and street trees soften the hard urban fabric.
+      const greenMat = mat(0x465a49,0.95,0.0);
+      const trunkMat = mat(0x77634a);
+      const leafMat = mat(0x74836a,0.92,0.0);
+      function addTree(x,z,scale=1) {
+        cylinder(world,0.045*scale,0.06*scale,0.36*scale,trunkMat,x,0.20*scale,z,8);
+        const crown = new THREE.Mesh(new THREE.IcosahedronGeometry(0.24*scale,1),leafMat);
+        crown.position.set(x,0.47*scale,z); crown.castShadow=true; world.add(crown);
+      }
+      box(world,0.9,0.045,0.65,greenMat,-2.55,0.04,1.0,false,true);
+      box(world,0.85,0.045,0.55,greenMat,1.12,0.04,-2.78,false,true);
+      [[-2.75,0.9],[-2.35,1.1],[0.92,-2.8],[1.3,-2.7],[3.95,0.7],[3.9,-0.15]].forEach((p,i)=>addTree(p[0],p[1],i%2?0.85:1));
+
+      // Walkable connections radiate from the station entrance to actual urban destinations.
+      const routes = [
+        [[-0.35,0.075,0.92],[-0.9,0.075,1.55],[-1.65,0.075,2.55]],
+        [[0.2,0.075,0.92],[0.9,0.075,1.5],[1.55,0.075,2.55]],
+        [[-0.8,0.075,-0.25],[-1.8,0.075,-0.9],[-2.7,0.075,-2.1]],
+        [[0.45,0.075,-0.3],[1.2,0.075,-1.0],[1.9,0.075,-2.1]],
+        [[0.8,0.075,0.85],[1.9,0.075,1.25],[2.65,0.075,1.68]]
+      ];
+      const routeCurves = routes.map(points=>line(world,points,pathMat,0.024).curve);
+      // Flat station/transfer markers sit on the street plan, not in orbit around the scene.
+      const markerMat = new THREE.MeshStandardMaterial({color:0xffd44d,emissive:0x8a6100,emissiveIntensity:0.55,roughness:0.3});
+      [[-0.35,0.08,0.92],[2.65,0.08,1.68],[-1.65,0.08,2.55],[1.55,0.08,2.55]].forEach((p,i)=>{
+        cylinder(world,0.11,0.11,0.045,markerMat,p[0],p[1],p[2],20);
+        cylinder(world,0.035,0.035,0.16,markerMat,p[0],p[1]+0.1,p[2],12);
+      });
+
+      // A two-car commuter train moves slowly along the rail corridor.
+      const train = new THREE.Group();
+      world.add(train);
+      function addTrainCar(offset=0) {
+        const car = new THREE.Group();
+        train.add(car);
+        box(car,1.22,0.39,0.46,mat(0xd5d8d2,0.32,0.3),offset,0.48,0,false,true);
+        box(car,1.13,0.16,0.025,goldMat,offset,0.48,0.245,false,false);
+        box(car,0.92,0.13,0.018,mat(0x334b50,0.22,0.4),offset,0.65,0.24,false,false);
+        box(car,0.06,0.22,0.025,mat(0xf0eee2),offset-0.57,0.56,0.245,false,false);
+        box(car,0.06,0.22,0.025,mat(0xf0eee2),offset+0.57,0.56,0.245,false,false);
+        for(const wx of [-0.38,0.38]) {
+          const wheel1 = cylinder(car,0.075,0.075,0.055,mat(0x242625,0.45,0.5),offset+wx,0.27,-0.18,12); wheel1.rotation.x=Math.PI/2;
+          const wheel2 = cylinder(car,0.075,0.075,0.055,mat(0x242625,0.45,0.5),offset+wx,0.27,0.18,12); wheel2.rotation.x=Math.PI/2;
+        }
+      }
+      addTrainCar(-0.67); addTrainCar(0.67);
+      train.position.set(-3.1,0,-1.52);
+
+      // Pedestrian-flow pulses follow the ground-level paths, rather than orbiting a central sphere.
+      const pulseMaterial = new THREE.MeshBasicMaterial({color:0xffe28a});
+      const pulseGeometry = new THREE.SphereGeometry(0.045,12,10);
+      const pulses=[];
+      routeCurves.forEach((curve,routeIndex)=>{
+        for(let j=0;j<2;j++) {
+          const pulse=new THREE.Mesh(pulseGeometry,pulseMaterial);
+          world.add(pulse);
+          pulses.push({mesh:pulse,curve,t:(j*0.48+routeIndex*0.17)%1,speed:0.045+routeIndex*0.004});
+        }
+      });
+
+      // Resize and subtle parallax only: the city remains an isometric district, never an atom-like orbit.
+      let pointerX=0,pointerY=0,targetX=0,targetY=0;
+      stage.addEventListener('pointermove',event=>{
+        const r=stage.getBoundingClientRect();
+        targetX=((event.clientX-r.left)/r.width-0.5)*0.12;
+        targetY=((event.clientY-r.top)/r.height-0.5)*0.07;
+      },{passive:true});
+      stage.addEventListener('pointerleave',()=>{targetX=0;targetY=0;},{passive:true});
+      const resize=()=>{
+        const w=Math.max(1,stage.clientWidth),h=Math.max(1,stage.clientHeight),a=w/h;
+        camera.left=-view*a; camera.right=view*a; camera.top=view; camera.bottom=-view;
+        camera.updateProjectionMatrix();
+        renderer.setSize(w,h,false);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.6));
+        renderer.render(scene,camera);
+      };
+      if('ResizeObserver' in window) new ResizeObserver(resize).observe(stage);
+      else window.addEventListener('resize',resize,{passive:true});
+
+      const clock=new THREE.Clock();
+      let inView=true,pageVisible=document.visibilityState==='visible';
+      const landing=document.getElementById('landingView');
+      let landingVisible=!landing||!landing.hidden;
+      const renderFrame=()=>{
+        const t=clock.getElapsedTime();
+        pointerX+=(targetX-pointerX)*0.035;
+        pointerY+=(targetY-pointerY)*0.035;
+        camera.position.x=8.8+pointerX*2.2;
+        camera.position.y=9.6+pointerY*1.4;
+        camera.lookAt(0,0.35,0);
+        // Very small camera drift gives depth while preserving a stable isometric urban reading.
+        train.position.x=-3.2+((t*0.22)%6.2);
+        pulses.forEach(p=>{
+          p.t=(p.t+p.speed*0.016)%1;
+          p.mesh.position.copy(p.curve.getPointAt(p.t));
+        });
+        stationGlow.intensity=18+Math.sin(t*1.6)*2.2;
+        renderer.render(scene,camera);
+      };
+      const updateLoop=()=>{
+        renderer.setAnimationLoop(!reducedMotion&&inView&&pageVisible&&landingVisible?renderFrame:null);
+        if(reducedMotion||!inView||!pageVisible||!landingVisible) renderer.render(scene,camera);
+      };
+      if('IntersectionObserver' in window) new IntersectionObserver(entries=>{inView=!!entries[0]?.isIntersecting;updateLoop();},{threshold:0.04}).observe(stage);
+      if(landing&&'MutationObserver' in window) new MutationObserver(()=>{landingVisible=!landing.hidden;updateLoop();}).observe(landing,{attributes:true,attributeFilter:['hidden']});
+      document.addEventListener('visibilitychange',()=>{pageVisible=document.visibilityState==='visible';updateLoop();});
+      resize(); updateLoop();
+      stage.classList.add('is-3d-ready');
+    } catch(error) {
+      console.warn('RuangSimpul 3D TOD tidak dapat dimuat; menggunakan ilustrasi fallback.',error);
+      showFallback();
+    }
+  })();
+})();
+</script>
+
+</body></html>
